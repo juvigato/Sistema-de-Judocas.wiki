@@ -115,3 +115,60 @@
         <td>E1-1. Performance </td>
     </tr>   
 </table>
+
+<!-- Caso de Uso 3 -->
+
+<table border="1">
+    <tr>
+        <td>Casos de Uso</td>
+        <th>E3 - Atualizar Aluno</th>
+    </tr>
+    <tr>
+        <td>Descrição</td>
+        <td>Pesquisa por alunos cadastrados no sistema</td>
+    </tr>
+    <tr>
+        <td>Ator(es)</td>
+        <td>Primário: Secretário</td>
+    </tr>
+    <tr>
+        <td>Prioridade</td>
+        <td>Alta</td>
+    </tr>
+    <tr>
+        <td>Risco</td>
+        <td>Baixo</td>
+    </tr>
+    <tr>
+        <td>Pre-condições / Suposições</td>
+        <td>1. Já existem alunos cadastrados no sistema; <br/>
+            2. O secretário já sabe qual aluno vai buscar e algumas dados sobre ele; <br/>
+            3. O secretário está com o sistema iniciado na tela principal.</td>
+    </tr>
+    <tr>
+        <td>Trigger</td>
+        <td>O Secretário necessecita dos dados de um aluno; Atualização de aluno;</td>
+    </tr>
+    <tr>
+        <td>Fluxo de eventos</td>
+        <td>1. O Secretário seleciona a opção “Pesquisar Aluno” no sistema; <br/>
+            2. O Sistema exibe a tela de busca de alunos; <br/>
+            3. O Secretário fornece ao sistema os dados que ele já sabe sobre o aluno; <br/>
+            4. O Secretário seleciona a opção “Buscar”; <br/>
+            5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis alunos que o Secretário estava procurando. </td>
+    </tr>
+        <tr>
+        <td>Fluxo Alternativo</td>
+        <td>4.a O Sistema não encontrou nenhum Aluno com os dados informados <br/>
+            4.a.1 O Sistema informa que nenhum aluno foi encontrado com os dados fornecidos; <br/>
+            4.a.2 Retorna para o passo 2.</td>
+    </tr>
+    <tr>
+        <td>Pós-condições</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Requisitos não-funcionais relacionados</td>
+        <td>E1-1. Performance </td>
+    </tr>   
+</table>
