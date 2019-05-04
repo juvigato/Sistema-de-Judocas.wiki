@@ -41,10 +41,10 @@
     </tr>
         <tr>
         <td>Fluxo Alternativo</td>
-        <td>6.a Dados inválidos foram fornecidos <br/> 
+        <td> <u> 6.a Dados inválidos foram fornecidos </u> <br/> 
             6.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos; <br/>
             6.a.2 Retorna para o passo 3. <br/>
-            6.b Dados obrigatórios não foram fornecidos <br/>
+            6.b <u> Dados obrigatórios não foram fornecidos </u> <br/>
             6.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos; <br/>
             6.b.2 Retorna para o passo 3.</td>
     </tr>
@@ -102,7 +102,7 @@
     </tr>
         <tr>
         <td>Fluxo Alternativo</td>
-        <td>4.a O Sistema não encontrou nenhum Aluno com os dados informados <br/>
+        <td> <u> 4.a O Sistema não encontrou nenhum Aluno com os dados informados </u> <br/>
             4.a.1 O Sistema informa que nenhum aluno foi encontrado com os dados fornecidos; <br/>
             4.a.2 Retorna para o passo 2.</td>
     </tr>
@@ -116,6 +116,7 @@
     </tr>   
 </table>
 
+
 <!-- Caso de Uso 3 -->
 
 <table border="1">
@@ -125,11 +126,12 @@
     </tr>
     <tr>
         <td>Descrição</td>
-        <td>Pesquisa por alunos cadastrados no sistema</td>
+        <td>Atualiza os dados pessoais de um aluno previamente cadastrado no sistema.</td>
     </tr>
     <tr>
         <td>Ator(es)</td>
-        <td>Primário: Secretário</td>
+        <td>Primário: Secretário <br/>
+            Secundário:Aluno, Professor</td>
     </tr>
     <tr>
         <td>Prioridade</td>
@@ -141,27 +143,38 @@
     </tr>
     <tr>
         <td>Pre-condições / Suposições</td>
-        <td>1. Já existem alunos cadastrados no sistema; <br/>
-            2. O secretário já sabe qual aluno vai buscar e algumas dados sobre ele; <br/>
-            3. O secretário está com o sistema iniciado na tela principal.</td>
+        <td>1. O Secretário sabe o número de registro do Aluno na Federação, ou sabe outras informações para que possa localizá-lo no sistema; <br/>
+            2. O secretário está com o sistema iniciado na tela principal.</td>
     </tr>
     <tr>
         <td>Trigger</td>
-        <td>O Secretário necessecita dos dados de um aluno; Atualização de aluno;</td>
+        <td>Mudanças nos dados pessoais do Aluno são notificados ao Secretário por Professor ou Aluno.</td>
     </tr>
     <tr>
         <td>Fluxo de eventos</td>
-        <td>1. O Secretário seleciona a opção “Pesquisar Aluno” no sistema; <br/>
-            2. O Sistema exibe a tela de busca de alunos; <br/>
-            3. O Secretário fornece ao sistema os dados que ele já sabe sobre o aluno; <br/>
-            4. O Secretário seleciona a opção “Buscar”; <br/>
-            5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis alunos que o Secretário estava procurando. </td>
+        <td>1. O Secretário seleciona a opção “Atualizar Aluno” no sistema; <br/>
+            2. O Sistema exibe a tela de atualização de alunos; <br/>
+            3. O Secretário fornece ao sistema o número de registro do Aluno a ser atualizado; <br/>
+            4. O Sistema exibe os dados do Aluno a ser atualizado; <br/>
+            5. O Secretário fornece os novos dados do Aluno; <br/>
+            6. O Secretário seleciona a opção “Atualizar Dados” <br/>
+            7. O Sistema confirma a atualização dos dados do Aluno; </td>
     </tr>
         <tr>
         <td>Fluxo Alternativo</td>
-        <td>4.a O Sistema não encontrou nenhum Aluno com os dados informados <br/>
-            4.a.1 O Sistema informa que nenhum aluno foi encontrado com os dados fornecidos; <br/>
-            4.a.2 Retorna para o passo 2.</td>
+        <td> <u> 3.a. O Secretário não sabe o número de registro do Aluno </u> <br/>
+                 3.a.1 O Secretário seleciona a opção “Procurar Aluno” <br/>
+                 3.a.2 O Sistema mostra a tela de busca de alunos; <br/>
+                 3.a.3 O Secretário fornece ao sistema os dados que ele já sabe sobre o aluno; <br/>
+                 3.a.4 O Secretário seleciona a opção “Buscar”; <br/>
+                 3.a.5 De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis alunos que o Secretário estava procurando. <br/>
+                 3.a.6 O Secretário seleciona o Aluno que está procurando <br/>
+             <u> 6.a Dados inválidos foram fornecidos </u> <br/>
+                 6.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos; <br/>
+                 6.a.2 Retorna para o passo 3. <br/>
+                 6.b Dados obrigatórios não foram fornecidos <br/>
+                 6.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos; <br/>
+                 6.b.2 Retorna para o passo 3.</td>
     </tr>
     <tr>
         <td>Pós-condições</td>
@@ -169,6 +182,7 @@
     </tr>
     <tr>
         <td>Requisitos não-funcionais relacionados</td>
-        <td>E1-1. Performance </td>
+        <td>E1-1. Usabilidade E1-2. < br/>
+            Confiabilidade </td>
     </tr>   
 </table>
