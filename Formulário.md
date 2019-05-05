@@ -319,3 +319,75 @@
         <td>E1-1. Performance </td>
     </tr>   
 </table>
+
+
+
+<!-- Caso de Uso 6 -->
+
+<table border="1">
+    <tr>
+        <td>Casos de Uso</td>
+        <th>E6 - Atualizar Professor</th>
+    </tr>
+    <tr>
+        <td>Descrição</td>
+        <td>Atualiza os dados pessoais de um professor previamente cadastrado no sistema.</td>
+    </tr>
+    <tr>
+        <td>Ator(es)</td>
+        <td>Primário: Secretário <br/>
+            Secundário: Professor </td>
+    </tr>
+    <tr>
+        <td>Prioridade</td>
+        <td>Alta</td>
+    </tr>
+    <tr>
+        <td>Risco</td>
+        <td>Baixo</td>
+    </tr>
+    <tr>
+        <td>Pre-condições / Suposições</td>
+        <td>1. O Secretário sabe o número de registro do Professor, ou sabe outras informações para que possa localizá-lo no sistema; <br/>
+            2. O Secretário está com o sistema iniciado na tela principal.</td>
+    </tr>
+    <tr>
+        <td>Trigger</td>
+        <td>Mudanças nos dados pessoais do Professor são notificados ao Secretário pelo mesmo.</td>
+    </tr>
+    <tr>
+        <td>Fluxo de eventos</td>
+        <td>1. O Secretário seleciona a opção “Atualizar Professor” no sistema; <br/>
+            2. O Sistema exibe a tela de atualização de professores; <br/>
+            3. O Secretário fornece ao sistema o número de registro do Professor a ser atualizado; <br/>
+            4. O Sistema exibe os dados do Professor a ser atualizado; <br/>
+            5. O Secretário fornece os novos dados do Professor; <br/>
+            6. O Secretário seleciona a opção “Atualizar Dados” <br/>
+            7. O Sistema confirma a atualização dos dados do Professor;</td>
+    </tr>
+        <tr>
+        <td>Fluxo Alternativo</td>
+        <td> <u> 3.a. O Secretário não sabe o número de registro do Professor </u> <br/>
+            3.a.1 O Secretário seleciona a opção “Procurar Professor” <br/>
+            3.a.2 O Sistema mostra a tela de busca de professores; <br/>
+            3.a.3 O Secretário fornece ao sistema os dados que ele já sabe sobre o professor; <br/>
+            3.a.4 O Secretário seleciona a opção “Buscar”; <br/>
+            3.a.5 De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis professores que o Secretário estava procurando; <br/>
+            3.a.6 O Secretário seleciona o Professor que está procurando. <br/>
+            <u> 6.a Dados inválidos foram fornecidos </u> <br/>
+            6.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos; <br/>
+            6.a.2 Retorna para o passo 3. <br/>
+             <u> 6.b Dados obrigatórios não foram fornecidos </u> <br/>
+            6.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos; <br/>
+            6.b.2 Retorna para o passo 3.</td>
+    </tr>
+    <tr>
+        <td>Pós-condições</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Requisitos não-funcionais relacionados</td>
+        <td>E1-1. Usabilidade <br/> 
+            E1-2. Confiabilidade </td>
+    </tr>   
+</table>
