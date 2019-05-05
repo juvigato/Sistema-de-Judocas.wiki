@@ -261,3 +261,61 @@
             E1-2. Confiabilidade </td>
     </tr>   
 </table>
+
+
+<!-- Caso de Uso 5 -->
+
+<table border="1">
+    <tr>
+        <td>Casos de Uso</td>
+        <th>E5 - Buscar Professor</th>
+    </tr>
+    <tr>
+        <td>Descrição</td>
+        <td>Pesquisa por professores cadastrados no sistema</td>
+    </tr>
+    <tr>
+        <td>Ator(es)</td>
+        <td>Primário: Secretário </td>
+    </tr>
+    <tr>
+        <td>Prioridade</td>
+        <td>Alta</td>
+    </tr>
+    <tr>
+        <td>Risco</td>
+        <td>Baixo</td>
+    </tr>
+    <tr>
+        <td>Pre-condições / Suposições</td>
+        <td>1. Já existem professores cadastrados no sistema; <br/>
+            2. O secretário já sabe qual professor vai buscar e algumas dados sobre ele; <br/>
+            3. O secretário está com o sistema iniciado na tela principal.</td>
+    </tr>
+    <tr>
+        <td>Trigger</td>
+        <td>O Secretário necessecita dos dados de um professor; Atualização de professor;</td>
+    </tr>
+    <tr>
+        <td>Fluxo de eventos</td>
+        <td>1. O Secretário seleciona a opção “Pesquisar Professor” no sistema; <br/>
+            2. O Sistema exibe a tela de busca de professores; <br/>
+            3. O Secretário fornece ao sistema os dados que ele já sabe sobre o professor; <br/>
+            4. O Secretário seleciona a opção “Buscar”; <br/>
+            5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis professores que o Secretário estava procurando.</td>
+    </tr>
+        <tr>
+        <td>Fluxo Alternativo</td>
+        <td> <u> 4.a O Sistema não encontrou nenhum Professor com os dados informados </u> <br/>
+            4.a.1 O Sistema informa que nenhum professor foi encontrado com os dados fornecidos;
+            4.a.2 Retorna para o passo 2.</td>
+    </tr>
+    <tr>
+        <td>Pós-condições</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Requisitos não-funcionais relacionados</td>
+        <td>E1-1. Performance </td>
+    </tr>   
+</table>
