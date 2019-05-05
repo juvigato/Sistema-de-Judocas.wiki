@@ -241,7 +241,7 @@
     </tr>
         <tr>
         <td>Fluxo Alternativo</td>
-        <td> <u> 4.4.a O Sistema não encontra nenhum Professor <u/> <br/>
+        <td> <u> 4.4.a O Sistema não encontra nenhum Professor </u> <br/>
             4.4.a.1 O Sistema informa que não encontrou nenhum resultado para aquela busca; <br/>
             4.4.a.1 Retorna para o passo 4.2 <br/>
             7.a <u> Dados inválidos foram fornecidos </u> <br/>
