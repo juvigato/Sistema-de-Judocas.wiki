@@ -454,3 +454,63 @@
             E1-2. Confiabilidade </td>
     </tr>   
 </table>
+
+
+
+
+<!-- Caso de Uso 8 -->
+
+<table border="1">
+    <tr>
+        <td>Casos de Uso</td>
+        <th>E8 - Buscar Entidade</th>
+    </tr>
+    <tr>
+        <td>Descrição</td>
+        <td>Pesquisa por entidades cadastradas no sistema</td>
+    </tr>
+    <tr>
+        <td>Ator(es)</td>
+        <td>Primário: Secretário </td>
+    </tr>
+    <tr>
+        <td>Prioridade</td>
+        <td>Alta</td>
+    </tr>
+    <tr>
+        <td>Risco</td>
+        <td>Baixo</td>
+    </tr>
+    <tr>
+        <td>Pre-condições / Suposições</td>
+        <td>1. Já existem entidades cadastradas no sistema; <br/>
+            2. O secretário já sabe qual entidade vai buscar e algumas dados sobre ela; <br/>
+            3. O secretário está com o sistema iniciado na tela principal.</td>
+    </tr>
+    <tr>
+        <td>Trigger</td>
+        <td>O Secretário necessecita dos dados de um entidade; Atualização de entidade;</td>
+    </tr>
+    <tr>
+        <td>Fluxo de eventos</td>
+        <td>1. O Secretário seleciona a opção “Pesquisar Entidades” no sistema; <br/>
+            2. O Sistema exibe a tela de busca de entidades; <br/>
+            3. O Secretário fornece ao sistema os dados que ele já sabe sobre a entidade; <br/>
+            4. O Secretário seleciona a opção “Buscar”; <br/>
+            5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis entidadees que o Secretário estava procurando.</td>
+    </tr>
+        <tr>
+        <td>Fluxo Alternativo</td>
+        <td> <u> 4.a O Sistema não encontrou nenhuma Entidade com os dados informados </u> <br/>
+            4.a.1 O Sistema informa que nenhuma Entidade foi encontrada com os dados fornecidos; <br/>
+            4.a.2 Retorna para o passo 2.</td>
+    </tr>
+    <tr>
+        <td>Pós-condições</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Requisitos não-funcionais relacionados</td>
+        <td>E1-1. Performance</td>
+    </tr>   
+</table>
