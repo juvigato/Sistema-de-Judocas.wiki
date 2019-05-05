@@ -44,7 +44,7 @@
         <td> <u> 6.a Dados inválidos foram fornecidos </u> <br/> 
             6.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos; <br/>
             6.a.2 Retorna para o passo 3. <br/>
-            6.b <u> Dados obrigatórios não foram fornecidos </u> <br/>
+            <u> 6.b Dados obrigatórios não foram fornecidos </u> <br/>
             6.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos; <br/>
             6.b.2 Retorna para o passo 3.</td>
     </tr>
@@ -169,10 +169,10 @@
                  3.a.4 O Secretário seleciona a opção “Buscar”; <br/>
                  3.a.5 De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis alunos que o Secretário estava procurando. <br/>
                  3.a.6 O Secretário seleciona o Aluno que está procurando <br/>
-             <u> 6.a Dados inválidos foram fornecidos </u> <br/>
+                 <u> 6.a Dados inválidos foram fornecidos </u> <br/>
                  6.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos; <br/>
                  6.a.2 Retorna para o passo 3. <br/>
-                 6.b Dados obrigatórios não foram fornecidos <br/>
+                 <u> 6.b Dados obrigatórios não foram fornecidos </u> <br/>
                  6.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos; <br/>
                  6.b.2 Retorna para o passo 3.</td>
     </tr>
