@@ -1,1 +1,1 @@
-![Modelo de dominio](https://github.com/juvigato/Sistema-de-Judocas/blob/master/Modelo%20de%20dominio.png)
+![Modelo de dominio](https://github.com/juvigato/Sistema-de-Judocas/blob/master/modelo%20de%20dominio.png)
