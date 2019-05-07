@@ -11,4 +11,26 @@
 </ul>
 <br>
 <h2>Diagrama entidade relacionamento</h2>
-![a](https://github.com/juvigato/Sistema-de-Judocas/blob/master/apresentacao.png)
+
+![Diagrama entidade relacionamento](https://github.com/juvigato/Sistema-de-Judocas/blob/master/diagrama%20entidade%20relacionamento.png)
+
+<h2>Diagrama de classes de dominio</h2>
+
+![Diagrama de dominio](https://github.com/juvigato/Sistema-de-Judocas/blob/master/modelo%20de%20dominio.png)
+
+<h2>Diagrama de casos de uso</h2>
+
+![Diagrama de casos de uso](https://github.com/juvigato/Sistema-de-Judocas/blob/master/diagrama%20de%20casos%20de%20uso.png)
+
+<h2>Diagrama de colaboração</h2>
+
+![Diagrama de comunicação](https://github.com/juvigato/Sistema-de-Judocas/blob/master/diagrama%20de%20comunicacao.png)
+
+<h1>Padrões de projetos utilizados</h1>
+<ul>
+  <li>Strategy</li>
+  <li>MVC</li>
+  <li>DAO</li>
+  <li>Composite</li> 
+  <li>Façade</li>
+</ul>
