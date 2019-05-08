@@ -200,10 +200,14 @@ Recebe a carteira de filiado gerada pelo sistema. </td>
         <tr>
             <th rowspan="2"> Nome da Aplicação </th>
             <th colspan="2"> Descrição </th>
-        </tr>
+        <tr>
+            <th>Caso de uso</th>
+</tr>
         <tr> 
-            <td rowspan = "4"> FPIJ-App </td>
-            <td colspan = "4"> Responsável pela utilização direta do sistema, cadastrando aluno, professores, entidades e emitindo carteira de filiados. </td>
+            <td rowspan = "2"> FPIJ-App </td>
+            <td colspan = "2"> Responsável pela utilização direta do sistema, cadastrando aluno, professores, entidades e emitindo carteira de filiados. </td>
+        <tr>
+            <td>Utiliza os Casos de Uso: E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, E11, E12, H13, H14, H15</td>
         </tr>
     </table>
     <h4> 4.5 Requisitos detalhados de Casos de Uso </h4>
