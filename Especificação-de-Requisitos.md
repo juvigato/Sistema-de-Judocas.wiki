@@ -43,26 +43,19 @@
             <td> Interface Gráfica de Usuário (Graphic User Interface) </td>
         </tr>
     </table>
-    
     <li> <h2> RESTRIÇÕES </h2></li>
     <h4> 2.1 Restrições de Equipe e Processo de Desenvolvimento </h4>
     <p> Uma restrição é o fato de a equipe ser formada por apenas dois desenvolvedores, que ficaram responsáveis tanto pela parte de projeto do sistema, quanto pela administração do banco de dados e pela implementação do sistema.</p>
-    
     <h4> 2.2 Restrições Ambientais e de Tecnologia </h4>
     <p> Pelo fato de a Federação não poder bancar os custos da compra de ambientes integrados para desenvolvimento e sistemas de gerenciamento de banco de dados proprietários, a implementação do sistema proposto deverá ser baseada em software livre. </p>
-    
     <h4> 2.3 Restrições de Entrega e Implantação </h4>
     <p> Deve-se preferencialmente optar pela utilização de um SGBD embarcado, evitando assim que o usuário tenha necessidade de instalar e configurar o mesmo além da própria instalação da aplicação. </p>
-    
     <li> <h2> RISCOS </h2></li>
     <h4> 3.1 Riscos Tecnológicos </h4>
     <p> O principal risco é a migração de dados, sujeita a conflitos de generalização (quando um atributo ou classe assume valor de muitos atributos ou representa várias classes em outro banco de dados) e conflitos de tipos de dados (um tipo de dado difere de outro tipo de dado do atributo com mesmo significado em outro banco de dados). A aplicação atual é totalmente baseada no Microsoft Access que é uma tecnologia proprietária. O Sistema proposto deverá utilizar um Sistema Gerenciador de Banco de Dados (SGBD) livre que melhor se adeque ao problema. As adaptações podem representar também riscos no que diz respeito ao prazo de entrega. </p>
-    
     <h4> 3.2 Riscos de Habilidades e Recursos </h4>
     <p> Apesar do time de desenvolvedores ter familiaridade com Java, existe o fato de não terem antes executado migração de dados de tabelas não normalizadas. </p>
-    
     <li> <h2> Requisitos Funcionais </h2></li>
-    
     <h4> 4.1 Funcionalidades Principais </h4>
     <h4> 4.1.1 Características Essenciais </h4>
     <ul>
@@ -70,16 +63,13 @@
         <li> Cadastro de Professores (Inserção, Atualização, Busca e Deleção) </li>
         <li> Cadastro de Entidades (Inserção, Atualização, Busca e Deleção) </li>
     </ul>
-    
     <h4> 4.1.2 Características de Alto Valor </h4>
     <ul>
         <li> Emissão de relatórios de Alunos, Entidades e Professores </li>
         <li> Emissão da Carteira de Filiado </li>
         <li> Relatório de aniversariantes do mês </li>
     </ul>
-    
     <h4> 4.2 Atores </h4>
-    
     <table border="1">
         <tr>
             <th> Nome do Ator </th>
@@ -100,16 +90,12 @@ Recebe a carteira de filiado gerada pelo sistema. </td>
 Recebe a carteira de filiado gerada pelo sistema. </td>
         </tr>
     </table>
-    
     <h4> 4.2.1 Ator: Secretário </h4>
     <p> Esta pessoa é responsável pela utilização direta do sistema, cadastrando alunos, professores, entidades e emitindo carteira de filiados. A esta pessoa não é necessário ter um alto grau de escolaridade, bastando um grau equivalente ao Ensino Médio. Mas é preciso que tenha familiaridade com o sistema operacional Microsoft Windows, além de habilidades de digitação. Esta pessoa será treinada para utilizar o sistema. </p>
-    
     <h4> 4.2.2 Ator: Professor </h4>
     <p> Esta pessoa não irá interagir diretamente com o sistema. É responsável por informar os dados para que o Secretário possa cadastrá-lo no sistema e receber a carteira assim gerada. </p>
-    
     <h4> 4.2.3 Ator: Aluno </h4>
     <p> Esta pessoa não irá interagir diretamente com o sistema. É responsável por informar os dados para que o Secretário possa cadastrá-lo no sistema e receber a carteira assim gerada. </p>
-    
     <h4> 4.3 Casos de Uso </h4>
     <table border="1">
         <tr>
