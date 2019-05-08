@@ -195,36 +195,17 @@ Recebe a carteira de filiado gerada pelo sistema. </td>
             <td> Permite a emissão de relatório do filiados que aniversariam no mês corrente </td>
         </tr>
     </table>
-    
     <h4> 4.4 Aplicações </h4>
-    
     <table border="1">
         <tr>
             <th rowspan="2"> Nome da Aplicação </th>
             <th colspan="2"> Descrição </th>
         </tr>
         <tr> 
-            <td> FPIJ-App </td>
-            <td> Responsável pela utilização direta do sistema, cadastrando aluno, professores, entidades e emitindo carteira de filiados. </td>
+            <td rowspan = "3"> FPIJ-App </td>
+            <td colspan = "3"> Responsável pela utilização direta do sistema, cadastrando aluno, professores, entidades e emitindo carteira de filiados. </td>
         </tr>
     </table>
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
 </ol>
 
 <!--check box issue-->
