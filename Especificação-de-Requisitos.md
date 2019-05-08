@@ -202,8 +202,41 @@ Recebe a carteira de filiado gerada pelo sistema. </td>
             <th colspan="2"> Descrição </th>
         </tr>
         <tr> 
-            <td rowspan = "3"> FPIJ-App </td>
-            <td colspan = "3"> Responsável pela utilização direta do sistema, cadastrando aluno, professores, entidades e emitindo carteira de filiados. </td>
+            <td rowspan = "4"> FPIJ-App </td>
+            <td colspan = "4"> Responsável pela utilização direta do sistema, cadastrando aluno, professores, entidades e emitindo carteira de filiados. </td>
+        </tr>
+    </table>
+    <h4> 4.5 Requisitos detalhados de Casos de Uso </h4>
+    <h4> 4.5.1 FPIJ-App – Requisitos </h4>
+    <p> Esta seção lista todos os requisitos detalhados para FPIJ-App </p>
+    <table border="1">
+        <tr>
+            <th> Cód. do Requisito </th>
+            <th> Descrição </th>
+        </tr>
+        <tr> 
+            <td> E1-1 </td>
+            <td> O Sistema deve permitir ao Secretário inserir, buscar, editar e deletar Alunos </td>
+        </tr>
+        <tr> 
+            <td> E2-1 </td>
+            <td> O Sistema deve permitir ao Secretário inserir, buscar, editar e deletar Professores </td>
+        </tr>
+        <tr> 
+            <td> E3-1 </td>
+            <td> O Sistema deve permitir ao Secretário inserir, buscar, editar e deletar Entidades </td>
+        </tr>
+    </table>
+    <li><h2> Requisitos Não-Funcionais </h2></li>
+    <p> Este Sistema não demanda grande capacidade de processamento </p>
+    <table border="1">
+        <tr>
+            <th> Cód. do Requisito </th>
+            <th> Descrição </th>
+        </tr>
+        <tr> 
+            <td> E1-101 </td>
+            <td> jklç </td>
         </tr>
     </table>
 </ol>
