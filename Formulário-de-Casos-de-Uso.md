@@ -103,207 +103,556 @@
         <td> </td>
     </tr>
 </table>
-<ol>
     <h2> Formulário de Casos de Uso </h2>
-    <table border="1">
-        <tr>
-            <td> Casos de Uso </td>
-            <th> E1 - Adicionar Aluno </th>
-        </tr>
-        <tr> 
-            <td> Descrição </td>
-            <td> Registra dados do aluno no sistema </td>
-        </tr>
-        <tr> 
-            <td> Ator(es) </td>
-            <td> Primário: Secretário <br>
-                 Secundário:Aluno, Professor </td>
-        </tr>
-        <tr> 
-            <td> Prioridade </td>
-            <td> Alta </td>
-        </tr>
-        <tr> 
-            <td> Risco </td>
-            <td> Baixo </td>
-        </tr>
-        <tr> 
-            <td> Pre-condições / Suposições </td>
-            <td> 1. O secretário está com o sistema iniciado na tela principal. <br>
-                2. A taxa de filiação já foi paga; </td>
-        </tr>
-        <tr> 
-            <td> GUI </td>
-            <td> Interface Gráfica de Usuário (Graphic User Interface) </td>
-        </tr>
-    </table>
-    <li> <h2>RESTRIÇÕES</h2> </li>
-    <h4> 2.1 Restrições de Equipe e Processo de Desenvolvimento </h4>
-    <p> Uma restrição é o fato de a equipe ser formada por apenas dois desenvolvedores, que ficaram responsáveis tanto pela parte de projeto do sistema, quanto pela administração do banco de dados e pela implementação do sistema.</p>
-    <h4> 2.2 Restrições Ambientais e de Tecnologia </h4>
-    <p> Pelo fato de a Federação não poder bancar os custos da compra de ambientes integrados para desenvolvimento e sistemas de gerenciamento de banco de dados proprietários, a implementação do sistema proposto deverá ser baseada em software livre. </p>
-    <h4> 2.3 Restrições de Entrega e Implantação </h4>
-    <p> Deve-se preferencialmente optar pela utilização de um SGBD embarcado, evitando assim que o usuário tenha necessidade de instalar e configurar o mesmo além da própria instalação da aplicação. </p>
-    <li> <h2> RISCOS </h2></li>
-    <h4> 3.1 Riscos Tecnológicos </h4>
-    <p> O principal risco é a migração de dados, sujeita a conflitos de generalização (quando um atributo ou classe assume valor de muitos atributos ou representa várias classes em outro banco de dados) e conflitos de tipos de dados (um tipo de dado difere de outro tipo de dado do atributo com mesmo significado em outro banco de dados). A aplicação atual é totalmente baseada no Microsoft Access que é uma tecnologia proprietária. O Sistema proposto deverá utilizar um Sistema Gerenciador de Banco de Dados (SGBD) livre que melhor se adeque ao problema. As adaptações podem representar também riscos no que diz respeito ao prazo de entrega. </p>
-    <h4> 3.2 Riscos de Habilidades e Recursos </h4>
-    <p> Apesar do time de desenvolvedores ter familiaridade com Java, existe o fato de não terem antes executado migração de dados de tabelas não normalizadas. </p> 
-    <li> <h2> Requisitos Funcionais </h2></li> 
-    <h4> 4.1 Funcionalidades Principais </h4>
-    <h4> 4.1.1 Características Essenciais </h4>
-    <ul>
-        <li> Cadastro de Alunos (Inserção, Atualização, Busca e Deleção) </li>
-        <li> Cadastro de Professores (Inserção, Atualização, Busca e Deleção) </li>
-        <li> Cadastro de Entidades (Inserção, Atualização, Busca e Deleção) </li>
-    </ul>
-    <h4> 4.1.2 Características de Alto Valor </h4>
-    <ul>
-        <li> Emissão de relatórios de Alunos, Entidades e Professores </li>
-        <li> Emissão da Carteira de Filiado </li>
-        <li> Relatório de aniversariantes do mês </li>
-    </ul>
-    <h4> 4.2 Atores </h4> 
-    <table border="1">
-        <tr>
-            <th> Nome do Ator </th>
-            <th> Descrição </th>
-        </tr>
-        <tr> 
-            <td> Secretário </td>
-            <td> Responsável pela utilização direta do sistema, cadastrando aluno, professores, entidades e emitindo carteira de filiados. </td>
-        </tr>
-        <tr> 
-            <td> Professor </td>
-            <td> Informa seus dados para que o Secretário possa cadastrá-lo; 
-Recebe a carteira de filiado gerada pelo sistema. </td>
-        </tr>
-        <tr> 
-            <td> Aluno </td>
-            <td> Informa seus dados para que o Secretário possa cadastrá-lo; 
-Recebe a carteira de filiado gerada pelo sistema. </td>
-        </tr>
-    </table>
-    <h4> 4.2.1 Ator: Secretário </h4>
-    <p> Esta pessoa é responsável pela utilização direta do sistema, cadastrando alunos, professores, entidades e emitindo carteira de filiados. A esta pessoa não é necessário ter um alto grau de escolaridade, bastando um grau equivalente ao Ensino Médio. Mas é preciso que tenha familiaridade com o sistema operacional Microsoft Windows, além de habilidades de digitação. Esta pessoa será treinada para utilizar o sistema. </p>
-    <h4> 4.2.2 Ator: Professor </h4>
-    <p> Esta pessoa não irá interagir diretamente com o sistema. É responsável por informar os dados para que o Secretário possa cadastrá-lo no sistema e receber a carteira assim gerada. </p>
-    <h4> 4.2.3 Ator: Aluno </h4>
-    <p> Esta pessoa não irá interagir diretamente com o sistema. É responsável por informar os dados para que o Secretário possa cadastrá-lo no sistema e receber a carteira assim gerada. </p>  
-    <h4> 4.3 Casos de Uso </h4>
-    <table border="1">
-        <tr>
-            <th> Nome do Caso de Uso </th>
-            <th> Propriedade </th>
-            <th> Nº </th>
-            <th> Descrição </th>
-        </tr>
-        <tr> 
-            <td> Adicionar Aluno </td>
-            <td> E </td>
-            <td> 1 </td>
-            <td> Este caso de uso permite ao Secretário adicionar um novo aluno no sistema </td>
-        </tr>
-        <tr> 
-            <td> Atualizar Aluno </td>
-            <td> E </td>
-            <td> 2 </td>
-            <td> Este caso de uso permite ao Secretário atualizar os dados de um aluno </td>
-        </tr>
-        <tr> 
-            <td> Apagar Aluno </td>
-            <td> E </td>
-            <td> 3 </td>
-            <td> Este caso de uso permite ao Secretário apagar do sistema o registro de um aluno </td>
-        </tr>
-        <tr> 
-            <td> Buscar Aluno </td>
-            <td> E </td>
-            <td> 4 </td>
-            <td> Este caso de uso permite ao Secretário buscar dados de alunos a partir de seu número de registro </td>
-        </tr>
-        <tr> 
-            <td> Adicionar Professor </td>
-            <td> E </td>
-            <td> 5 </td>
-            <td> Este caso de uso permite ao Secretário adicionar um novo professor no sistema </td>
-        </tr>
-        <tr> 
-            <td> Atualizar Professor </td>
-            <td> E </td>
-            <td> 6 </td>
-            <td> Este caso de uso permite ao Secretário atualizar os dados de um professor </td>
-        </tr>
-        <tr> 
-            <td> Apagar Professor </td>
-            <td> E </td>
-            <td> 7 </td>
-            <td> Este caso de uso permite ao Secretário apagar do sistema o registro de um professor </td>
-        </tr>
-        <tr> 
-            <td> Buscar Professor </td>
-            <td> E </td>
-            <td> 8 </td>
-            <td> Este caso de uso permite ao Secretário buscar dados de professor a partir de seu número de registro </td>
-        </tr>
-        <tr> 
-            <td> Adicionar Entidade </td>
-            <td> E </td>
-            <td> 9 </td>
-            <td> Este caso de uso permite ao Secretário adicionar uma nova entidade no sistema </td>
-        </tr>
-        <tr> 
-            <td> Atualizar Entidade </td>
-            <td> E </td>
-            <td> 10 </td>
-            <td> Este caso de uso permite ao Secretário atualizar os dados de uma entidade </td>
-        </tr>
-        <tr> 
-            <td> Apagar Entidade </td>
-            <td> E </td>
-            <td> 11 </td>
-            <td> Este caso de uso permite ao Secretário apagar do sistema o registro de uma entidade </td>
-        </tr>
-        <tr> 
-            <td> Buscar Entidade </td>
-            <td> E </td>
-            <td> 12 </td>
-            <td> Este caso de uso permite ao Secretário buscar dados de uma entidade a partir de seu CNPJ </td>
-        </tr>
-        <tr> 
-            <td> Emitir Relatórios  </td>
-            <td> H </td>
-            <td> 13 </td>
-            <td> Este caso de uso permite ao Secretário atualizar os dados de uma entidade </td>
-        </tr>
-        <tr> 
-            <td> Apagar Entidade </td>
-            <td> H </td>
-            <td> 14 </td>
-            <td> Permite emissão de primeira ou segunda via da carteira de filiado(Professor ou Aluno) </td>
-        </tr>
-        <tr> 
-            <td> Buscar Entidade </td>
-            <td> H </td>
-            <td> 15 </td>
-            <td> Permite a emissão de relatório do filiados que aniversariam no mês corrente </td>
-        </tr>
-    </table> 
-    <h4> 4.4 Aplicações </h4> 
-    <table border="1">
-        <tr>
-            <td rowspan="2"> Nome da Aplicação </td>
-            <td colspan="2"> Descrição </td>
-        </tr>
-        <tr> 
-            <td> Casos de Uso </td>
-        </tr>  
-        <tr>
-            <td rowspan="2"> FPIJ-App </td>
-            <td colspan="2"> Aplicação desktop para gerenciar as  transações de inserção, edição, busca e deleção de Filiados e Entidades. </td>
-        </tr>
-        <tr> 
-            <td> Utiliza os Casos de Uso: E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, E11, E12, H13, H14, H15 </td>
-        </tr>  
-    </table>
+<table border="1">
+    <tr>
+        <td> Casos de Uso </td>
+        <th> E1 - Adicionar Aluno </th>
+    </tr>
+    <tr> 
+        <td> Descrição </td>
+        <td> Registra dados do aluno no sistema </td>
+    </tr>
+    <tr> 
+        <td> Ator(es) </td>
+        <td> Primário: Secretário <br>
+             Secundário:Aluno, Professor </td>
+    </tr>
+    <tr> 
+        <td> Prioridade </td>
+        <td> Alta </td>
+    </tr>
+    <tr> 
+        <td> Risco </td>
+        <td> Baixo </td>
+    </tr>
+    <tr> 
+        <td> Pre-condições / Suposições </td>
+        <td> 1. O secretário está com o sistema iniciado na tela principal. <br>
+             2. A taxa de filiação já foi paga; </td>
+    </tr>
+    <tr> 
+        <td> Trigger </td>
+        <td> O Aluno ou Professor solicita ao secretário filiação de Aluno na Federação; </td>
+    </tr>
+    <tr> 
+        <td> Fluxo de Eventos </td>
+        <td> 1. O Aluno ou Professor solicita filiação de um aluno; <br>
+             2. O Secretário seleciona a opção “Cadastrar Aluno” do sistema; <br>
+             3. O Sistema exibe a tela de cadastro de alunos; <br>
+             4. O Aluno ou Professor fornece os dados do aluno a ser cadastrado; <br>
+             5. O Secretário insere os dados do Aluno no sistema; <br>
+             6. O Secretário seleciona a opção “Confirmar Cadastro”; <br>
+             7. O Sistema confirma a filiação do Aluno e fornece o número de filiado; </td>
+    </tr>
+    <tr> 
+        <td> Fluxo Alternativo </td>
+        <td> <u> 6.a Dados inválidos foram fornecidos </u> <br>
+             6.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrijidos; <br>
+             6 .a.2 Retorna para o passo 3. <br>
+             <u> 6.b Dados obrigatórios não foram fornecidos </u> <br> 
+             6.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos; <br>
+             6.b.2 Retorna para o passo 3. </td>
+    </tr>
+    <tr> 
+        <td> Pós-condições </td>
+        <td> 1. O secretário está com o sistema iniciado na tela principal. <br>
+            2. A taxa de filiação já foi paga; </td>
+    </tr>
+    <tr> 
+        <td> Requisitos não- funcionais relacionados </td>
+        <td> E1-1. Usabilidade <br> 
+            E1-2. Confiabilidade</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td> Casos de Uso </td>
+        <th> E2 - Buscar Aluno </th>
+    </tr>
+    <tr> 
+        <td> Descrição </td>
+        <td> Pesquisa por alunos cadastrados no sistema </td>
+    </tr>
+    <tr> 
+        <td> Ator(es) </td>
+        <td> Primário: Secretário </td>
+    </tr>
+    <tr> 
+        <td> Prioridade </td>
+        <td> Alta </td>
+    </tr>
+    <tr> 
+        <td> Risco </td>
+        <td> Baixo </td>
+    </tr>
+    <tr> 
+        <td> Pre-condições / Suposições </td>
+        <td> 1. Já existem alunos cadastrados no sistema; <br> 
+            2. O secretário já sabe qual aluno vai buscar e algumas dados sobre ele; <br>
+            3. O secretário está com o sistema iniciado na tela principal. </td>
+    </tr>
+    <tr> 
+        <td> Trigger </td>
+        <td> O Secretário necessecita dos dados de um aluno; Atualização de aluno; </td>
+    </tr>
+    <tr> 
+        <td> Fluxo de Eventos </td>
+        <td> 1. O Secretário seleciona a opção “Pesquisar Aluno” no sistema; <br>
+            2. O Sistema exibe a tela de busca de alunos; <br>
+            3. O Secretário fornece ao sistema os dados que ele já sabe sobre o aluno; <br>
+            4. O Secretário seleciona a opção “Buscar”; <br>
+            5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis alunos que o Secretário estava procurando. </td>
+    </tr>
+    <tr> 
+        <td> Fluxo Alternativo </td>
+        <td> <u> 4.a O Sistema não encontrou nenhum Aluno com os dados informados </u> <br>
+            4.a.1 O Sistema informa que nenhum aluno foi encontrado com os dados fornecidos; <br>
+            4.a.2 Retorna para o passo 2.</td>
+    </tr>
+    <tr> 
+        <td> Pós-condições </td>
+        <td>  </td>
+    </tr>
+    <tr> 
+        <td> Requisitos não- funcionais relacionados </td>
+        <td> E1-1. Performance </td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td> Casos de Uso </td>
+        <th> E3 - Atualizar Aluno </th>
+    </tr>
+    <tr> 
+        <td> Descrição </td>
+        <td> Atualiza os dados pessoais de um aluno previamente cadastrado no sistema. </td>
+    </tr>
+    <tr> 
+        <td> Ator(es) </td>
+        <td> Primário: Secretário <br>
+            Secundário:Aluno, Professor</td>
+    </tr>
+    <tr> 
+        <td> Prioridade </td>
+        <td> Alta </td>
+    </tr>
+    <tr> 
+        <td> Risco </td>
+        <td> Baixo </td>
+    </tr>
+    <tr> 
+        <td> Pre-condições / Suposições </td>
+        <td> 1. O Secretário sabe o número de registro do Aluno na Federação, ou sabe outras informações para que possa localizá-lo no sistema; <br>
+            2. O secretário está com o sistema iniciado na tela principal. </td>
+    </tr>
+    <tr> 
+        <td> Trigger </td>
+        <td> Mudanças nos dados pessoais do Aluno são notificados ao Secretário por Professor ou Aluno. </td>
+    </tr>
+    <tr> 
+        <td> Fluxo de Eventos </td>
+        <td> 1. O Secretário seleciona a opção “Atualizar Aluno” no sistema; <br>
+            2. O Sistema exibe a tela de atualização de alunos; <br>
+            3. O Secretário fornece ao sistema o número de registro do Aluno a ser atualizado; <br>
+            4. O Sistema exibe os dados do Aluno a ser atualizado; <br>
+            5. O Secretário fornece os novos dados do Aluno; <br>
+            6. O Secretário seleciona a opção “Atualizar Dados” <br>
+            7. O Sistema confirma a atualização dos dados do Aluno;</td>
+    </tr>
+    <tr> 
+        <td> Fluxo Alternativo </td>
+        <td> <u> 3.a. O Secretário não sabe o número de registro do Aluno </u> <br>
+            3.a.1 O Secretário seleciona a opção “Procurar Aluno” <br>
+            3.a.2 O Sistema mostra a tela de busca de alunos; <br>
+            3.a.3 O Secretário fornece ao sistema os dados que ele já sabe sobre o aluno; <br>
+            3.a.4 O Secretário seleciona a opção “Buscar”; <br>
+            3.a.5 De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis alunos que o Secretário estava procurando. <br>
+            3.a.6 O Secretário seleciona o Aluno que está procurando <br>
+            <u> 6.a Dados inválidos foram fornecidos </u> <br>
+            6.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrijidos; <br>
+            6.a.2 Retorna para o passo 3. <br>
+            <u> 6.b Dados obrigatórios não foram fornecidos </u> <br>
+            6.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos; <br>
+            6.b.2 Retorna para o passo 3.</td>
+    </tr>
+    <tr> 
+        <td> Pós-condições </td>
+        <td>  </td>
+    </tr>
+    <tr> 
+        <td> Requisitos não- funcionais relacionados </td>
+        <td> E1-1. Usabilidade <br> 
+            E1-2. Confiabilidade </td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td> Casos de Uso </td>
+        <th> E4 - Adicionar Professor </th>
+    </tr>
+    <tr> 
+        <td> Descrição </td>
+        <td> Registra um professor no sistema </td>
+    </tr>
+    <tr> 
+        <td> Ator(es) </td>
+        <td> Primário: Secretário <br>
+            Secundário: Professor</td>
+    </tr>
+    <tr> 
+        <td> Prioridade </td>
+        <td> Alta </td>
+    </tr>
+    <tr> 
+        <td> Risco </td>
+        <td> Baixo </td>
+    </tr>
+    <tr> 
+        <td> Pre-condições / Suposições </td>
+        <td> 1. O secretário está com o sistema iniciado na tela principal. <br>
+            2. O Professor foi autorizado pela Federação para ministar aulas de judô; </td>
+    </tr>
+    <tr> 
+        <td> Trigger </td>
+        <td> O Professor solicita ao secretário sua filiação; </td>
+    </tr>
+    <tr> 
+        <td> Fluxo de Eventos </td>
+        <td> 1. O Professor solicita seu cadastro; <br>
+            2. O Secretário seleciona a opção “Cadastrar Professor” no sistema; <br>
+            3. O Sistema exibe a tela de cadastro de professores;<br>
+            4. Se o Professor já tem registro no Sistema como Aluno<br>
+            4.1 O Secretário seleciona a opção “Buscar Filiado”;<br>
+            4.2 O Sistema mostra a tela de busca de filiados;<br>
+            4.3 O Secretário informa os dados que sabe sobre o Professor; <br>
+            4.4 O Secretário seleciona a opção “Buscar”<br>
+            4.5 O Sistema mostra uma lista de possíveis Professores;<br>
+            4.6 O Secretário seleciona o professor que está procurando;<br>
+            5. Senão<br>
+            5.1 O Secretário insere os dados do Professor ao Sistema;<br>
+            6. O Secretário insere as Entidades em que o professor ministra aulas; <br>
+            7. O Secretário seleciona a opção “Confirmar Cadastro”;<br>
+            8. O Sistema confirma o cadastro do Professor e informa o número de filiado do mesmo;</td>
+    </tr>
+    <tr> 
+        <td> Fluxo Alternativo </td>
+        <td> <u> 4.4.a O Sistema não encontra nenhum Professor </u> <br>
+            4.4.a.1 O Sistema informa que não encontrou nenhum resultado para aquela busca; <br>
+            4.4.a.1 Retorna para o passo 4.2 <br>
+            <u> 7.a Dados inválidos foram fornecidos </u> <br>
+            7.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrijidos; <br>
+            7.a.2 Retorna para o passo 3. <br>
+            <u> 7.b Dados obrigatórios não foram fornecidos </u> <br>
+            7.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos; <br>
+            7.b.2 Retorna para o passo 3.</td>
+    </tr>
+    <tr> 
+        <td> Pós-condições </td>
+        <td>  </td>
+    </tr>
+    <tr> 
+        <td> Requisitos não- funcionais relacionados </td>
+        <td> E1-1. Usabilidade <br> 
+            E1-2. Confiabilidade </td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td> Casos de Uso </td>
+        <th> E5 - Buscar Professor </th>
+    </tr>
+    <tr> 
+        <td> Descrição </td>
+        <td> Pesquisa por professores cadastrados no sistema </td>
+    </tr>
+    <tr> 
+        <td> Ator(es) </td>
+        <td> Primário: Secretário </td>
+    </tr>
+    <tr> 
+        <td> Prioridade </td>
+        <td> Alta </td>
+    </tr>
+    <tr> 
+        <td> Risco </td>
+        <td> Baixo </td>
+    </tr>
+    <tr> 
+        <td> Pre-condições / Suposições </td>
+        <td> 1. Já existem professores cadastrados no sistema; <br>
+            2. O secretário já sabe qual professor vai buscar e algumas dados sobre ele; <br>
+            3. O secretário está com o sistema iniciado na tela principal.</td>
+    </tr>
+    <tr> 
+        <td> Trigger </td>
+        <td> O Secretário necessecita dos dados de um professor; Atualização de professor;</td>
+    </tr>
+    <tr> 
+        <td> Fluxo de Eventos </td>
+        <td> 1. O Secretário seleciona a opção “Pesquisar Professor” no sistema; <br>
+            2. O Sistema exibe a tela de busca de professores; <br>
+            3. O Secretário fornece ao sistema os dados que ele já sabe sobre o professor; <br>
+            4. O Secretário seleciona a opção “Buscar”; <br>
+            5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis professores que o Secretário estava procurando.</td>
+    </tr>
+    <tr> 
+        <td> Fluxo Alternativo </td>
+        <td> <u> 4.a O Sistema não encontrou nenhum Professor com os dados informados </u> <br>
+            4.a.1 O Sistema informa que nenhum professor foi encontrado com os dados fornecidos; <br>
+            4.a.2 Retorna para o passo 2.</td>
+    </tr>
+    <tr> 
+        <td> Pós-condições </td>
+        <td>  </td>
+    </tr>
+    <tr> 
+        <td> Requisitos não- funcionais relacionados </td>
+        <td> E1-1. Performance </td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td> Casos de Uso </td>
+        <th> E6 - Atualizar Professor </th>
+    </tr>
+    <tr> 
+        <td> Descrição </td>
+        <td> Atualiza os dados pessoais de um professor previamente cadastrado no sistema. </td>
+    </tr>
+    <tr> 
+        <td> Ator(es) </td>
+        <td> Primário: Secretário <br>
+            Secundário: Professor</td>
+    </tr>
+    <tr> 
+        <td> Prioridade </td>
+        <td> Alta </td>
+    </tr>
+    <tr> 
+        <td> Risco </td>
+        <td> Baixo </td>
+    </tr>
+    <tr> 
+        <td> Pre-condições / Suposições </td>
+        <td> 1. O Secretário sabe o número de registro do Professor, ou sabe outras informações para que possa localizá-lo no sistema; <br>
+            2. O Secretário está com o sistema iniciado na tela principal.</td>
+    </tr>
+    <tr> 
+        <td> Trigger </td>
+        <td> Mudanças nos dados pessoais do Professor são notificados ao Secretário pelo mesmo.</td>
+    </tr>
+    <tr> 
+        <td> Fluxo de Eventos </td>
+        <td> 1. O Secretário seleciona a opção “Atualizar Professor” no sistema; <br>
+            2. O Sistema exibe a tela de atualização de professores; <br>
+            3. O Secretário fornece ao sistema o número de registro do Professor a ser atualizado; <br>
+            4. O Sistema exibe os dados do Professor a ser atualizado; <br>
+            5. O Secretário fornece os novos dados do Professor; <br>
+            6. O Secretário seleciona a opção “Atualizar Dados” <br>
+            7. O Sistema confirma a atualização dos dados do Professor;</td>
+    </tr>
+    <tr> 
+        <td> Fluxo Alternativo </td>
+        <td> <u> 3.a. O Secretário não sabe o número de registro do Professor </u> <br>
+            3.a.1 O Secretário seleciona a opção “Procurar Professor” <br>
+            3.a.2 O Sistema mostra a tela de busca de professores; <br>
+            3.a.3 O Secretário fornece ao sistema os dados que ele já sabe sobre o professor; <br>
+            3.a.4 O Secretário seleciona a opção “Buscar”; <br>
+            3.a.5 De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis professores que o Secretário estava procurando; <br>
+            3.a.6 O Secretário seleciona o Professor que está procurando. <br>
+            <u> 6.a Dados inválidos foram fornecidos </u> <br>
+            6.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrijidos; <br>
+            6.a.2 Retorna para o passo 3. <br>
+            <u> 6.b Dados obrigatórios não foram fornecidos </u> <br>
+            6.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos; <br>
+            6.b.2 Retorna para o passo 3.</td>
+    </tr>
+    <tr> 
+        <td> Pós-condições </td>
+        <td>  </td>
+    </tr>
+    <tr> 
+        <td> Requisitos não- funcionais relacionados </td>
+        <td> E1-1. Usabilidade <br> 
+            E1-2. Confiabilidade </td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td> Casos de Uso </td>
+        <th> E7 - Adicionar Entidade </th>
+    </tr>
+    <tr> 
+        <td> Descrição </td>
+        <td> Registra uma Entidade no sistema </td>
+    </tr>
+    <tr> 
+        <td> Ator(es) </td>
+        <td> Primário: Secretário </td>
+    </tr>
+    <tr> 
+        <td> Prioridade </td>
+        <td> Alta </td>
+    </tr>
+    <tr> 
+        <td> Risco </td>
+        <td> Baixo </td>
+    </tr>
+    <tr> 
+        <td> Pre-condições / Suposições </td>
+        <td> 1. O secretário está com o sistema iniciado na tela principal. </td>
+    </tr>
+    <tr> 
+        <td> Trigger </td>
+        <td> Uma nova entidade oferecer prática de Judô; </td>
+    </tr>
+    <tr> 
+        <td> Fluxo de Eventos </td>
+        <td> 1. O Professor informa que ministra aulas em uma entidade que ainda não está cadastrada no sistema e fornece-lhe os dados sobre a Entidade; <br>
+            2. O Secretário seleciona a opção “Cadastrar Entidade” no sistema; <br>
+            3. O Sistema exibe a tela de cadastro de entidades; <br>
+            4. O Secretário insere os dados da Entidade no Sistema; <br>
+            5. O Secretário seleciona a opção “Confirmar Cadastro”; <br>
+            6. O Sistema confirma o cadastro da Entidade.</td>
+    </tr>
+    <tr> 
+        <td> Fluxo Alternativo </td>
+        <td> <u> 5.a Dados inválidos foram fornecidos </u> <br>
+            5.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrijidos; <br>
+            5.a.2 Retorna para o passo 3. <br>
+            5.b Dados obrigatórios não foram fornecidos <br>
+            5.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos; <br>
+            5.b.2 Retorna para o passo 3.</td>
+    </tr>
+    <tr> 
+        <td> Pós-condições </td>
+        <td>  </td>
+    </tr>
+    <tr> 
+        <td> Requisitos não- funcionais relacionados </td>
+        <td> E1-1. Usabilidade <br> 
+            E1-2. Confiabilidade </td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td> Casos de Uso </td>
+        <th> E8 - Buscar Entidade </th>
+    </tr>
+    <tr> 
+        <td> Descrição </td>
+        <td> Pesquisa por entidades cadastradas no sistema </td>
+    </tr>
+    <tr> 
+        <td> Ator(es) </td>
+        <td> Primário: Secretário </td>
+    </tr>
+    <tr> 
+        <td> Prioridade </td>
+        <td> Alta </td>
+    </tr>
+    <tr> 
+        <td> Risco </td>
+        <td> Baixo </td>
+    </tr>
+    <tr> 
+        <td> Pre-condições / Suposições </td>
+        <td> 1. Já existem entidades cadastradas no sistema; <br>
+            2. O secretário já sabe qual entidade vai buscar e algumas dados sobre ela; <br>
+            3. O secretário está com o sistema iniciado na tela principal. </td>
+    </tr>
+    <tr> 
+        <td> Trigger </td>
+        <td> O Secretário necessecita dos dados de um entidade; Atualização de entidade; </td>
+    </tr>
+    <tr> 
+        <td> Fluxo de Eventos </td>
+        <td> 1. O Secretário seleciona a opção “Pesquisar Entidades” no sistema; <br>
+            2. O Sistema exibe a tela de busca de entidades; <br>
+            3. O Secretário fornece ao sistema os dados que ele já sabe sobre a entidade; <br>
+            4. O Secretário seleciona a opção “Buscar”; <br>
+            5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis entidadees que o Secretário estava procurando.</td>
+    </tr>
+    <tr> 
+        <td> Fluxo Alternativo </td>
+        <td> <u> 4.a O Sistema não encontrou nenhuma Entidade com os dados informados </u> <br>
+            4.a.1 O Sistema informa que nenhuma Entidade foi encontrada com os dados fornecidos; <br>
+            4.a.2 Retorna para o passo 2.</td>
+    </tr>
+    <tr> 
+        <td> Pós-condições </td>
+        <td>  </td>
+    </tr>
+    <tr> 
+        <td> Requisitos não- funcionais relacionados </td>
+        <td> E1-1. Performance </td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td> Casos de Uso </td>
+        <th> E9 - Atualizar Entidade </th>
+    </tr>
+    <tr> 
+        <td> Descrição </td>
+        <td> Atualiza os dados de uma Entidade previamente cadastrada no sistema. </td>
+    </tr>
+    <tr> 
+        <td> Ator(es) </td>
+        <td> Primário: Secretário </td>
+    </tr>
+    <tr> 
+        <td> Prioridade </td>
+        <td> Alta </td>
+    </tr>
+    <tr> 
+        <td> Risco </td>
+        <td> Baixo </td>
+    </tr>
+    <tr> 
+        <td> Pre-condições / Suposições </td>
+        <td> 1. O Secretário está com o sistema iniciado na tela principal. </td>
+    </tr>
+    <tr> 
+        <td> Trigger </td>
+        <td> Mudanças nos dados da Entidade são notificados ao Secretário. </td>
+    </tr>
+    <tr> 
+        <td> Fluxo de Eventos </td>
+        <td> 1. O Secretário seleciona a opção “Atualizar Entidade” no sistema; <br>
+            2. O Sistema exibe a tela de atualização de entidades; <br>
+            3. O Secretário fornece ao sistema o número de registro da Entidade a ser atualizada; <br>
+            4. O Sistema exibe os dados da Entidade a ser atualizada; <br>
+            5. O Secretário fornece os novos dados da Entidade; <br>
+            6. O Secretário seleciona a opção “Atualizar Dados” <br>
+            7. O Sistema confirma a atualização dos dados da Entidade;</td>
+    </tr>
+    <tr> 
+        <td> Fluxo Alternativo </td>
+        <td> <u> 3.a. O Secretário não sabe o número de registro da Entidade </u> <br>
+            3.a.1 O Secretário seleciona a opção “Procurar Entidade” <br>
+            3.a.2 O Sistema mostra a tela de busca de entidades; <br>
+            3.a.3 O Secretário fornece ao sistema os dados que ele já sabe sobre a entidade; <br>
+            3.a.4 O Secretário seleciona a opção “Buscar”; <br>
+            3.a.5 De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis entidades que o Secretário estava procurando; <br>
+            3.a.6 O Secretário seleciona a Entidade que está procurando. <br>
+            <u> 6.a Dados inválidos foram fornecidos </u> <br>
+            6.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrijidos; <br>
+            6.a.2 Retorna para o passo 3. <br>
+            <u> 6.b Dados obrigatórios não foram fornecidos </u> <br>
+            6.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos; <br>
+            6.b.2 Retorna para o passo 3.</td>
+    </tr>
+    <tr> 
+        <td> Pós-condições </td>
+        <td>  </td>
+    </tr>
+    <tr> 
+        <td> Requisitos não- funcionais relacionados </td>
+        <td> E1-1. Usabilidade <br>
+            E1-2. Integridade de Dados </td>
+    </tr>
+</table>
+        
 <!--check box issue-->
