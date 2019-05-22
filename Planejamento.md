@@ -1,6 +1,6 @@
 <h1>Casos de uso</h1>
 <ol>
-    <li>E1 - Adicionar Aluno</li>
+    <a href="https://github.com/juvigato/Sistema-de-Judocas/wiki/E1---Adicionar-Aluno"><li>E1 - Adicionar Aluno</li></a>
     <li>E2 - Buscar Aluno</li>
     <li>E3 - Atualizar Aluno</li>
     <li>E4 - Adicionar Professor</li>
