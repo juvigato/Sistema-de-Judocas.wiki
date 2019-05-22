@@ -1,1 +1,35 @@
-a
+<h1>Tabela de cenários</h1>
+        <table>
+            <tr>
+                <th>Número</th>
+                <th>Cenário</th>
+            </tr>
+            <tr>
+                <td>01</td>
+                <td>FP</td>
+            </tr>
+            <tr>
+                <td>02</td>
+                <td>FP+FA01+FP</td>
+                <td>FP+FA02+FP</td>
+            </tr>
+        </table>
+        <h2>Tabela de decisão</h2>
+        <table>
+            <tr>
+                <th></th>
+                <th></th>
+                <th>01</th>
+                <th>02</th>
+                <th>03</th>
+            </tr>
+            <tr>
+                <td>01</td>
+                <td>FP</td>
+            </tr>
+            <tr>
+                <td>02</td>
+                <td>FP+FA01+FP</td>
+                <td>FP+FA02+FP</td>
+            </tr>
+        </table>
