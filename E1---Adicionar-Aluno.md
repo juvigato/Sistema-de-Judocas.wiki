@@ -108,15 +108,27 @@
         <table>
             <tr>
                 <th></th>
-                <th></th>
+                <th>Nome</th>
+                <th>CBJ</th>
                 <th>CPF</th>
-                <th></th>
+                <th>E-mail</th>
+                <th>Data-nascimento</th>
+                <th>RG</th>
+                <th>Orgão</th>
+                <th>Fone 1</th>
+                <th>Fone 2</th>
             </tr>
             <tr>
                 <td>TC01</td>
-                <td></td>
-                <td>422.866.567-87</td>
-                <td></td>
+                <td>Juliana</td>
+                <td>112</td>
+                <td>Rua Lacerda</td>
+                <td>ju.v@h.com</td>
+                <td>08/03/99</td>
+                <td>44.567.867-6</td>
+                <td>SSP</td>
+                <td>(11)4442-5678</td>
+                <td>96382-5632</td>
             </tr>
         </table>
         <h3>Resultados</h3>
@@ -146,15 +158,27 @@
         <table>
             <tr>
                 <th></th>
-                <th></th>
+                <th>Nome</th>
+                <th>CBJ</th>
                 <th>CPF</th>
-                <th></th>
+                <th>E-mail</th>
+                <th>Data-nascimento</th>
+                <th>RG</th>
+                <th>Orgão</th>
+                <th>Fone 1</th>
+                <th>Fone 2</th>
             </tr>
             <tr>
                 <td>TC01</td>
+                <td>Juliana</td>
+                <td>112</td>
                 <td></td>
-                <td></td>
-                <td></td>
+                <td>ju.v@h.com</td>
+                <td>08/03/99</td>
+                <td>44.567.867-6</td>
+                <td>SSP</td>
+                <td>(11)4442-5678</td>
+                <td>96382-5632</td>
             </tr>
         </table>
         <h3>Resultados</h3>
