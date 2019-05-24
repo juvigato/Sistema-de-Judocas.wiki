@@ -53,7 +53,7 @@
         <h3>Ambiente</h3>
         <ul>
             <li>Aluno já estar cadastrado</li>
-            <li>Nome do aluno ser "Leo" e o número de registro ser "1244"</li>
+            <li>Nome do aluno ser "Leo" e o número de registro ser "1244", CPF 422.866.567-87, email ser leo@l.com, data-nascimento 08/04/99, RG 44.561.267-1, orgão SSP, telefone 1 ser 2342-5678<, telefone 2 ser 96382-7732.</li>
         </ul>
         <h3>Procedimento</h3>
         <ol>
@@ -68,13 +68,25 @@
                 <th></th>
                 <th>Nome</th>
                 <th>CBJ</th>
-                <th>Nome-novo</th>
+                <th>CPF</th>
+                <th>E-mail</th>
+                <th>Data-nascimento</th>
+                <th>RG</th>
+                <th>Orgão</th>
+                <th>Fone 1</th>
+                <th>Fone 2</th>
             </tr>
             <tr>
                 <td>TC01</td>
-                <td>Leon</td>
+                <td>Leo</td>
                 <td>1244</td>
-                <td>Leona</td>
+                <td>422.866.567-87</td>
+                <td>leo@l.com</td>
+                <td>08/04/99</td>
+                <td>44.561.267-1</td>
+                <td>SSP</td>
+                <td>2342-5678</td>
+                <td>96382-7732</td>
         </table>
         <h3>Resultados</h3>
         <table>
