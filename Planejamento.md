@@ -4,7 +4,7 @@
     <a href="https://github.com/juvigato/Sistema-de-Judocas/wiki/E2---Buscar-Aluno"><li>E2 - Buscar Aluno</li></a>
     <a href="https://github.com/juvigato/Sistema-de-Judocas/wiki/E3---Atualizar-Aluno"><li>E3 - Atualizar Aluno</li></a>
     <a href="https://github.com/juvigato/Sistema-de-Judocas/wiki/E4-Adicionar-Professor"><li>E4 - Adicionar Professor</li></a>
-    <li>E5 - Buscar Professor</li>
+    <a href="https://github.com/juvigato/Sistema-de-Judocas/wiki/E5---Buscar-Professor"><li>E5 - Buscar Professor</li></a>
     <li>E6 - Atualizar Professor</li>
     <li>E7 - Adicionar Entidade</li>
     <li>E8 - Buscar Entidade</li>
