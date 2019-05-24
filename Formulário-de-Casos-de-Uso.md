@@ -521,7 +521,7 @@
         <td> <u> 5.a Dados inválidos foram fornecidos </u> <br>
             5.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrijidos; <br>
             5.a.2 Retorna para o passo 3. <br>
-            5.b Dados obrigatórios não foram fornecidos <br>
+            <u> 5.b Dados obrigatórios não foram fornecidos </u> <br>
             5.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos; <br>
             5.b.2 Retorna para o passo 3.</td>
     </tr>
