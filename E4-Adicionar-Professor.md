@@ -52,15 +52,13 @@
         <h2>TC01</h2>
         <h3>Ambiente</h3>
         <ul>
-            <li>Aluno já estar cadastrado</li>
-            <li>Nome do aluno ser "Leo" e o número de registro ser "1244"</li>
+            <li>Professor não possui cadastro</li>
         </ul>
         <h3>Procedimento</h3>
         <ol>
-            <li>Selecionar opção "atualizar aluno"</li>
-            <li>Fornecer número CBJ do aluno</li>
-            <li>Fornecer novos dados</li>
-            <li>Selecionar a opção "atualizar dados"</li>
+            <li>Selecionar opção "cadastrar professor"</li>
+            <li>Insere dados do professor</li>
+            <li>Selecionar a opção "confirmar cadastro"</li>
         </ol>
         <h3>Valores</h3>
         <table>
@@ -68,40 +66,48 @@
                 <th></th>
                 <th>Nome</th>
                 <th>CBJ</th>
-                <th>Nome-novo</th>
+                <th>CPF</th>
+                <th>E-mail</th>
+                <th>Data-nascimento</th>
+                <th>RG</th>
+                <th>Orgão</th>
+                <th>Fone 1</th>
+                <th>Fone 2</th>
             </tr>
             <tr>
-                <td>TC01</td>
-                <td>Leon</td>
-                <td>1244</td>
-                <td>Leona</td>
+                <td>Jimin</td>
+                <td>1254</td>
+                <td>501.866.567-67</td>
+                <td>jimin@h.com</td>
+                <td>19/07/95</td>
+                <td>44.127.867-6</td>
+                <td>SSP</td>
+                <td>(11)4342-5678</td>
+                <td>96942-5632</td>
         </table>
         <h3>Resultados</h3>
         <table>
             <tr>
                 <th></th>
-                <th>Nome do aluno</th>
                 <th>Mensagem do sistema</th>
             </tr>
             <tr>
                 <td>TC01</td>
-                <td>Leona</td>
-                <td>Confirma atualização de dados</td>
+                <td>Confirma cadastro do professor</td>
             </tr>
         </table>
         <h2>TC02</h2>
         <h3>Ambiente</h3>
         <ul>
-            <li>Aluno já estar cadastrado</li>
-            <li>Nome do aluno ser "Leo" e o número de registro ser "1244"</li>
-            <li>O secretário não sabe o número de registro do aluno</li>
+            <li>Professor possui cadastro como aluno</li>
+            <li>Nome do professor ser "Jimin" e o número de registro ser "1254"</li>
         </ul>
         <h3>Procedimento</h3>
         <ol>
-            <li>Selecionar opção "procurar aluno"</li>
-            <li>Fornece dados</li>
+            <li>Seleciona opção "Cadastrar professor"</li>
+            <li>Seleciona opção "Buscar Filiado"</li>
             <li>Seleciona "buscar"</li>
-            <li>Seleciona aluno buscado</li>
+            <li>Seleciona "buscar"</li>
         </ol>
         <h3>Valores</h3>
         <table>
@@ -112,36 +118,36 @@
             </tr>
             <tr>
                 <td>TC01</td>
-                <td>Leon</td>
-                <td>1244</td>
+                <td>Jimin</td>
+                <td>1254</td>
             </tr>
         </table>
         <h3>Resultados</h3>
         <table>
             <tr>
                 <th></th>
-                <th>Ação do sistema</th>
+                <th>Mensagem do sistema</th>
             </tr>
             <tr>
                 <td>TC01</td>
-                <td>Retorna lista de possíveis alunos</td>
+                <td>Informa que não encontrou nenhum resultado para aquela pesquisa</td>
             </tr>
         </table>
         <h2>TC03</h2>
         <h3>Ambiente</h3>
         <ul>
-            <li>Aluno já estar cadastrado</li>
-            <li>Número de registro do aluno ser 1244</li>
+            <li>Professor não ser cadastrado</li>
+            <li>Ter entidade já cadastrada</li>
         </ul>
         <h3>Procedimento</h3>
         <ol>
-            <li>Selecionar opção "atualizar aluno"</li>
-            <li>Fornece número de registro de aluno</li>
-            <li>Fornece novos dados do aluno</li>
-            <li>Seleciona a opção "atualizar dados"</li>
-            <li>Fornece número de registro do aluno</li>
-            <li>Fornece novos dados corrigidos do aluno</li>
-            <li>Seleciona a opção "atualizar dados"</li>
+            <li>Selecionar opção "cadastrar professor"</li>
+            <li>Insere dados do professor</li>
+            <li>Insere entidade</li>
+            <li>Seleciona "confirmar cadastro"</li>
+            <li>Insere dados corrigidos do professor</li>
+            <li>Insere entidade</li>
+            <li>Seleciona "confirmar cadastro"</li>
         </ol>
         <h3>Valores</h3>
         <table>
@@ -149,57 +155,39 @@
                 <th></th>
                 <th>Nome</th>
                 <th>CBJ</th>
-                <th>CBJ digitado</th>
-                <th>Nome-novo</th>
             </tr>
             <tr>
                 <td>TC01</td>
-                <td>Leon</td>
-                <td>1244</td>
-                <td>1243</td>
-                <td>Leona</td>
-            </tr>
-            <tr>
-                <td>TC02</td>
-                <td>Leon</td>
-                <td>1244</td>
-                <td>1243</td>
-                <td>Leona</td>
+                <td>Jimin</td>
+                <td>1252</td>
             </tr>
         </table>
         <h3>Resultados</h3>
         <table>
             <tr>
                 <th></th>
-                <th>Nome do aluno</th>
                 <th>Mensagem do sistema</th>
             </tr>
             <tr>
                 <td>TC01</td>
-                <td>Leona</td>
-                <td>Confirma atualização dos dados</td>
-            </tr>
-            <tr>
-                <td>TC02</td>
-                <td>Leon</td>
                 <td>Informa que dados inválidos foram fornecidos</td>
             </tr>
         </table>
         <h2>TC04</h2>
         <h3>Ambiente</h3>
         <ul>
-            <li>Aluno já estar cadastrado</li>
-            <li>Número de registro do aluno ser 1244</li>
+            <li>Professor não ser cadastrado</li>
+            <li>Ter entidade já cadastrada</li>
         </ul>
         <h3>Procedimento</h3>
         <ol>
-            <li>Selecionar opção "atualizar aluno"</li>
-            <li>Fornece número de registro de aluno</li>
-            <li>Fornece novos dados do aluno</li>
-            <li>Seleciona a opção "atualizar dados"</li>
-            <li>Fornece número de registro do aluno</li>
-            <li>Fornece dados que faltaram</li>
-            <li>Seleciona a opção "atualizar dados"</li>
+            <li>Selecionar opção "cadastra professor"</li>
+            <li>Insere dados do professor</li>
+            <li>Insere entidade</li>
+            <li>Seleciona a opção "confirma cadastro"</li>
+            <li>Insere dados obrigatórios</li>
+            <li>Insere entidade</li>
+            <li>Seleciona "confirmar cadastro"</li>
         </ol>
         <h3>Valores</h3>
         <table>
@@ -207,22 +195,11 @@
                 <th></th>
                 <th>Nome</th>
                 <th>CBJ</th>
-                <th>CBJ digitado</th>
-                <th>Nome-novo</th>
             </tr>
             <tr>
                 <td>TC01</td>
                 <td>Leon</td>
-                <td>1244</td>
                 <td></td>
-                <td>Leona</td>
-            </tr>
-            <tr>
-                <td>TC02</td>
-                <td>Leon</td>
-                <td>1244</td>
-                <td></td>
-                <td>Leona</td>
             </tr>
         </table>
         <h3>Resultados</h3>
@@ -234,12 +211,6 @@
             </tr>
             <tr>
                 <td>TC01</td>
-                <td>Leona</td>
-                <td>Confirma atualização dos dados</td>
-            </tr>
-            <tr>
-                <td>TC02</td>
-                <td>Leon</td>
                 <td>Informa que dados obrigatórios não foram fornecidos</td>
             </tr>
         </table>
