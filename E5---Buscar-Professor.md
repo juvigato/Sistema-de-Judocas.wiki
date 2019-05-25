@@ -38,7 +38,7 @@
         <h2>TC01</h2>
         <h3>Ambiente</h3>
         <ul>
-            <li>Professor estar cadastrado no sistema?</li>
+            <li>Professor estar cadastrado no sistema</li>
             <li>Nome do professor ser "Jimin" e registro ser 1254</li>
         </ul>
         <h3>Procedimento</h3>
