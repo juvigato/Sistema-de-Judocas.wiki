@@ -93,7 +93,7 @@
             </tr>
             <tr>
                 <td>TC01</td>
-                <td>/Jimin</td>
+                <td>Jimin</td>
                 <td>1255</td>
             </tr>
         </table>
