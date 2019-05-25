@@ -572,7 +572,7 @@
             2. O Sistema exibe a tela de busca de entidades; <br>
             3. O Secretário fornece ao sistema os dados que ele já sabe sobre a entidade; <br>
             4. O Secretário seleciona a opção “Buscar”; <br>
-            5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis entidadees que o Secretário estava procurando.</td>
+            5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis entidades que o Secretário estava procurando.</td>
     </tr>
     <tr> 
         <td> Fluxo Alternativo </td>
