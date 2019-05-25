@@ -23,7 +23,7 @@
             </tr>
             <tr>
                 <td>Decisão</td>
-                <td>O sistema encontra professor??<br>Secretário fornece novamente os dados?</td>
+                <td>O sistema encontra professor?<br>Secretário fornece novamente os dados?</td>
                 <td>Sim<br></td>
                 <td>Não<br>Sim</td>
             </tr>
