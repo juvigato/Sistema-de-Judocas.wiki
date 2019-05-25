@@ -104,8 +104,10 @@
         </table>
         <h2>TC02</h2>
         <h3>Ambiente</h3>
-        <li>Professor estar cadastrado no sistema</li>
+        <ul>
+            <li>Professor estar cadastrado no sistema</li>
             <li>Informações do professor serem nome como jimin, registro 1254, data-nascimento 08/04/1999, telefone 1 ser 4428-6654, telefone 2 ser 98676-5465, CPF 854.645.667-84, RG 50.254.368-6, Endereço Rua Santo Antonio, 56, Centro, São Paulo.</li>
+        </ul>
         <h3>Procedimento</h3>
         <ol>
             <li>Selecionar opção "procurar aluno"</li>
