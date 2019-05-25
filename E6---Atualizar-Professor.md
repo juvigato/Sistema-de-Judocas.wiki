@@ -93,7 +93,7 @@
         <table>
             <tr>
                 <th></th>
-                <th>Nome do aluno</th>
+                <th>Nome do professor</th>
                 <th>Mensagem do sistema</th>
             </tr>
             <tr>
@@ -154,17 +154,17 @@
         <h2>TC03</h2>
         <h3>Ambiente</h3>
         <ul>
-            <li>Aluno já estar cadastrado</li>
-            <li>Número de registro do aluno ser 1244</li>
+            <li>Professor estar cadastrado no sistema</li>
+            <li>Informações do professor serem nome como jimin, registro 1254, data-nascimento 08/04/1999, telefone 1 ser 4428-6654, telefone 2 ser 98676-5465, CPF 854.645.667-84, RG 50.254.368-6, Endereço Rua Santo Antonio, 56, Centro, São Paulo.</li>
         </ul>
         <h3>Procedimento</h3>
         <ol>
-            <li>Selecionar opção "atualizar aluno"</li>
-            <li>Fornece número de registro de aluno</li>
-            <li>Fornece novos dados do aluno</li>
-            <li>Seleciona a opção "atualizar dados"</li>
-            <li>Fornece número de registro do aluno</li>
-            <li>Fornece novos dados corrigidos do aluno</li>
+            <li>Seleciona opção "atualizar professor"</li>
+            <li>Fornecer número CBJ do professor</li>
+            <li>Fornecer novos dados do professor</li>
+            <li>Selecionar a opção "atualizar dados"</li>
+            <li>Fornece número de registro do professor</li>
+            <li>Fornece novos dados corrigidos do professor</li>
             <li>Seleciona a opção "atualizar dados"</li>
         </ol>
         <h3>Valores</h3>
@@ -173,56 +173,52 @@
                 <th></th>
                 <th>Nome</th>
                 <th>CBJ</th>
-                <th>CBJ digitado</th>
-                <th>Nome-novo</th>
+                <th>CPF</th>
+                <th>E-mail</th>
+                <th>Data-nascimento</th>
+                <th>RG</th>
+                <th>Orgão</th>
+                <th>Fone 1</th>
+                <th>Fone 2</th>
             </tr>
             <tr>
                 <td>TC01</td>
-                <td>Leon</td>
-                <td>1244</td>
-                <td>1243</td>
-                <td>Leona</td>
-            </tr>
-            <tr>
-                <td>TC02</td>
-                <td>Leon</td>
-                <td>1244</td>
-                <td>1243</td>
-                <td>Leona</td>
+                <td>Jimin</td>
+                <td>Jay</td>
+                <td>854.645.667-84</td>
+                <td>jimin@gmail.com</td>
+                <td>08/04/1999</td>
+                <td>50.254.368-6</td>
+                <td>SSP</td>
+                <td>4428-6654</td>
+                <td>98676-5465</td>
             </tr>
         </table>
         <h3>Resultados</h3>
         <table>
             <tr>
                 <th></th>
-                <th>Nome do aluno</th>
                 <th>Mensagem do sistema</th>
             </tr>
             <tr>
                 <td>TC01</td>
-                <td>Leona</td>
-                <td>Confirma atualização dos dados</td>
-            </tr>
-            <tr>
-                <td>TC02</td>
-                <td>Leon</td>
                 <td>Informa que dados inválidos foram fornecidos</td>
             </tr>
         </table>
         <h2>TC04</h2>
         <h3>Ambiente</h3>
         <ul>
-            <li>Aluno já estar cadastrado</li>
-            <li>Número de registro do aluno ser 1244</li>
+            <li>Professor estar cadastrado no sistema</li>
+            <li>Informações do professor serem nome como jimin, registro 1254, data-nascimento 08/04/1999, telefone 1 ser 4428-6654, telefone 2 ser 98676-5465, CPF 854.645.667-84, RG 50.254.368-6, Endereço Rua Santo Antonio, 56, Centro, São Paulo.</li>
         </ul>
         <h3>Procedimento</h3>
         <ol>
-            <li>Selecionar opção "atualizar aluno"</li>
-            <li>Fornece número de registro de aluno</li>
-            <li>Fornece novos dados do aluno</li>
-            <li>Seleciona a opção "atualizar dados"</li>
-            <li>Fornece número de registro do aluno</li>
-            <li>Fornece dados que faltaram</li>
+            <li>Seleciona opção "atualizar professor"</li>
+            <li>Fornecer número CBJ do professor</li>
+            <li>Fornecer novos dados do professor</li>
+            <li>Selecionar a opção "atualizar dados"</li>
+            <li>Fornece número de registro do professor</li>
+            <li>Fornece novos dados do professor, inclusive os obrigatórios</li>
             <li>Seleciona a opção "atualizar dados"</li>
         </ol>
         <h3>Valores</h3>
@@ -231,39 +227,35 @@
                 <th></th>
                 <th>Nome</th>
                 <th>CBJ</th>
-                <th>CBJ digitado</th>
-                <th>Nome-novo</th>
+                <th>CPF</th>
+                <th>E-mail</th>
+                <th>Data-nascimento</th>
+                <th>RG</th>
+                <th>Orgão</th>
+                <th>Fone 1</th>
+                <th>Fone 2</th>
             </tr>
             <tr>
                 <td>TC01</td>
-                <td>Leon</td>
-                <td>1244</td>
+                <td>Jimin</td>
                 <td></td>
-                <td>Leona</td>
-            </tr>
-            <tr>
-                <td>TC02</td>
-                <td>Leon</td>
-                <td>1244</td>
-                <td></td>
-                <td>Leona</td>
+                <td>854.645.667-84</td>
+                <td>jimin@gmail.com</td>
+                <td>08/04/1999</td>
+                <td>50.254.368-6</td>
+                <td>SSP</td>
+                <td>4428-6654</td>
+                <td>98676-5465</td>
             </tr>
         </table>
         <h3>Resultados</h3>
         <table>
             <tr>
                 <th></th>
-                <th>Nome do aluno</th>
                 <th>Mensagem do sistema</th>
             </tr>
             <tr>
                 <td>TC01</td>
-                <td>Leona</td>
-                <td>Confirma atualização dos dados</td>
-            </tr>
-            <tr>
-                <td>TC02</td>
-                <td>Leon</td>
                 <td>Informa que dados obrigatórios não foram fornecidos</td>
             </tr>
         </table>
