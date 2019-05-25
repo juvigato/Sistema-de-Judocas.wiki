@@ -110,10 +110,10 @@
         </ul>
         <h3>Procedimento</h3>
         <ol>
-            <li>Selecionar opção "procurar aluno"</li>
-            <li>Fornece dados</li>
-            <li>Seleciona "buscar"</li>
-            <li>Seleciona aluno buscado</li>
+            <li>Selecionar opção "atualizar professor"</li>
+            <li>Fornece número de registro do professor</li>
+            <li>Fornece novos dados</li>
+            <li>Seleciona "atualizar dados"</li>
         </ol>
         <h3>Valores</h3>
         <table>
