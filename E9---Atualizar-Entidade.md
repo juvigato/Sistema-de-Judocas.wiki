@@ -236,6 +236,14 @@
                 <td>4434-5346</td>
                 <td>Rua Giancinto Tognato, 910, Centro, São Judas</td>
             </tr>
+            <tr>
+                <td>TC02</td>
+                <td>Junee</td>
+                <td>50.356.456/0001</td>
+                <td>4427-6345</td>
+                <td>4434-5346</td>
+                <td>Rua Giancinto Tognato, 910, Centro, São Judas</td>
+            </tr>
         </table>
         <h3>Resultados</h3>
         <table>
