@@ -49,7 +49,6 @@
         </ul>
         <h3>Procedimento</h3>
         <ol>
-            <li>Um ambiente não é necessário nesse caso</li>
             <li>Pegar informação de aluno</li>
             <li>Insere informação</li>
             <li>Selecionar opção "confirmar cadastro"</li>
