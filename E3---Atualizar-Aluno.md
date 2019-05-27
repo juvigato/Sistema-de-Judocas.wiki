@@ -165,12 +165,12 @@
             <tr>
                 <td>TC01</td>
                 <td>Leon</td>
-                <td>Laura</td>
+                <td>1243</td>
             </tr>
             <tr>
                 <td>TC02</td>
                 <td>Leon</td>
-                <td>1243</td>
+                <td>Laura</td>
             </tr>
         </table>
         <h3>Resultados</h3>
