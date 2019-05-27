@@ -182,7 +182,7 @@
             </tr>
             <tr>
                 <td>TC01</td>
-                <td>Leona</td>
+                <td>Leon</td>
                 <td>Confirma atualização dos dados</td>
             </tr>
             <tr>
