@@ -72,7 +72,7 @@
         <h3>Ambiente</h3>
         <ul>
             <li>Aluno já estar cadastrado</li>
-            <li>Nome do aluno ser "Juliana"</li>
+            <li>Nome do aluno ser "Juliana" e seu registro CBJ deve ser 112</li>
         </ul>
         <h3>Procedimento</h3>
         <ol>
