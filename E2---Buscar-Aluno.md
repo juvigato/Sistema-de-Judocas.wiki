@@ -54,7 +54,7 @@
             </tr>
             <tr>
                 <td>TC01</td>
-                <td>Juliana</td>
+                <td>Leonardo</td>
                 <td>112</td>
         </table>
         <h3>Resultados</h3>
@@ -65,7 +65,7 @@
             </tr>
             <tr>
                 <td>TC01</td>
-                <td>Sistema confirma filiação</td>
+                <td>Retorna lista de alunos encontrados</td>
             </tr>
         </table>
         <h2>TC02</h2>
