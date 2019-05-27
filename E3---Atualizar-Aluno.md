@@ -49,7 +49,7 @@
             </tr>
         </table>
         <h1>Especificação</h1>
-        <h2>TC01</h2>
+        <h2>01</h2>
         <h3>Ambiente</h3>
         <ul>
             <li>Aluno já estar cadastrado</li>
@@ -101,11 +101,11 @@
                 <td>Confirma atualização de dados</td>
             </tr>
         </table>
-        <h2>TC02</h2>
+        <h2>02</h2>
         <h3>Ambiente</h3>
         <ul>
             <li>Aluno já estar cadastrado</li>
-            <li>Nome do aluno ser "Leo" e o número de registro ser "1244"</li>
+            <li>Nome do aluno ser "Leo" e o número de registro ser "1244", CPF 422.866.567-87, email ser leo@l.com, data-nascimento 08/04/99, RG 44.561.267-1, orgão SSP, telefone 1 ser 2342-5678, telefone 2 ser 96382-7732.</li>
             <li>O secretário não sabe o número de registro do aluno</li>
         </ul>
         <h3>Procedimento</h3>
@@ -139,11 +139,11 @@
                 <td>Retorna lista de possíveis alunos</td>
             </tr>
         </table>
-        <h2>TC03</h2>
+        <h2>03</h2>
         <h3>Ambiente</h3>
         <ul>
             <li>Aluno já estar cadastrado</li>
-            <li>Número de registro do aluno ser 1244</li>
+            <li>Nome do aluno ser "Leo" e o número de registro ser "1244", CPF 422.866.567-87, email ser leo@l.com, data-nascimento 08/04/99, RG 44.561.267-1, orgão SSP, telefone 1 ser 2342-5678, telefone 2 ser 96382-7732.</li>
         </ul>
         <h3>Procedimento</h3>
         <ol>
@@ -161,22 +161,16 @@
                 <th></th>
                 <th>Nome</th>
                 <th>CBJ</th>
-                <th>CBJ digitado</th>
-                <th>Nome-novo</th>
             </tr>
             <tr>
                 <td>TC01</td>
                 <td>Leon</td>
                 <td>1244</td>
-                <td>1243</td>
-                <td>Leona</td>
             </tr>
             <tr>
                 <td>TC02</td>
                 <td>Leon</td>
-                <td>1244</td>
                 <td>1243</td>
-                <td>Leona</td>
             </tr>
         </table>
         <h3>Resultados</h3>
@@ -197,7 +191,7 @@
                 <td>Informa que dados inválidos foram fornecidos</td>
             </tr>
         </table>
-        <h2>TC04</h2>
+        <h2>04</h2>
         <h3>Ambiente</h3>
         <ul>
             <li>Aluno já estar cadastrado</li>
@@ -219,22 +213,16 @@
                 <th></th>
                 <th>Nome</th>
                 <th>CBJ</th>
-                <th>CBJ digitado</th>
-                <th>Nome-novo</th>
             </tr>
             <tr>
                 <td>TC01</td>
                 <td>Leon</td>
-                <td>1244</td>
-                <td></td>
-                <td>Leona</td>
+                <td> </td>
             </tr>
             <tr>
                 <td>TC02</td>
                 <td>Leon</td>
                 <td>1244</td>
-                <td></td>
-                <td>Leona</td>
             </tr>
         </table>
         <h3>Resultados</h3>
