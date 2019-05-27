@@ -35,11 +35,11 @@
             </tr>
         </table>
         <h1>Especificação</h1>
-        <h2>TC01</h2>
+        <h2>01</h2>
         <h3>Ambiente</h3>
         <ul>
             <li>Aluno já estar cadastrado</li>
-            <li>Nome do aluno ser "Juliana"</li>
+            <li>Nome do aluno ser "Juliana" e seu registro CBJ deve ser 112</li>
         </ul>
         <h3>Procedimento</h3>
         <ol>
@@ -68,7 +68,7 @@
                 <td>Retorna lista de alunos encontrados</td>
             </tr>
         </table>
-        <h2>TC02</h2>
+        <h2>02</h2>
         <h3>Ambiente</h3>
         <ul>
             <li>Aluno já estar cadastrado</li>
