@@ -42,7 +42,7 @@
             </tr>
         </table>
         <h1>Especificação</h1>
-        <h2>TC01</h2>
+        <h2>01</h2>
         <h3>Ambiente</h3>
         <ul>
             <li>Entidade não estar cadastrada</li>
@@ -82,7 +82,7 @@
                 <td>Confirma cadastro da Entidade</td>
             </tr>
         </table>
-        <h2>TC02</h2>
+        <h2>02</h2>
         <h3>Ambiente</h3>
         <ul>
             <li>Entidade não estar cadastrada</li>
@@ -125,7 +125,7 @@
                 <td>Informa que dados inválidos foram fornecidos</td>
             </tr>
         </table>
-        <h2>TC03</h2>
+        <h2>03</h2>
         <h3>Ambiente</h3>
         <ul>
             <li>Entidade não estar cadastrada</li>
