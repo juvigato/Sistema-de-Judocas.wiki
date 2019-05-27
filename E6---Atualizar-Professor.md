@@ -49,7 +49,7 @@
             </tr>
         </table>
         <h1>Especificação</h1>
-        <h2>TC01</h2>
+        <h2>01</h2>
         <h3>Ambiente</h3>
         <ul>
             <li>Professor estar cadastrado no sistema</li>
@@ -102,18 +102,21 @@
                 <td>Confirma atualização de dados</td>
             </tr>
         </table>
-        <h2>TC02</h2>
+        <h2>02</h2>
         <h3>Ambiente</h3>
         <ul>
             <li>Professor estar cadastrado no sistema</li>
+            <li>Secretário não sabe o número de registro do Professor</li>
             <li>Informações do professor serem nome como jimin, registro 1254, data-nascimento 08/04/1999, telefone 1 ser 4428-6654, telefone 2 ser 98676-5465, CPF 854.645.667-84, RG 50.254.368-6, Endereço Rua Santo Antonio, 56, Centro, São Paulo.</li>
         </ul>
         <h3>Procedimento</h3>
         <ol>
             <li>Selecionar opção "atualizar professor"</li>
             <li>Fornece número de registro do professor</li>
-            <li>Fornece novos dados</li>
-            <li>Seleciona "atualizar dados"</li>
+            <li>seleciona a opção "Procurar Professor"</li>
+            <li>fornece dados sobre o professor</li>
+            <li>seleciona a opção "buscar"</li>
+            <li>Seleciona o professor buscado</li>
         </ol>
         <h3>Valores</h3>
         <table>
