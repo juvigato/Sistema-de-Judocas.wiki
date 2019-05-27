@@ -93,10 +93,11 @@
         </table>
         <h2>TC02</h2>
         <h3>Ambiente</h3>
-        <p>Não possui ambiente</p>
+        <ul>
+            <li>Um ambiente não é necessário nesse caso</li>
+        </ul>
         <h3>Procedimento</h3>
         <ol>
-            <li>Um ambiente não é necessário nesse caso</li>
             <li>Pegar informação de aluno</li>
             <li>Insere informação</li>
             <li>Selecionar opção "confirmar cadastro"</li>
@@ -142,11 +143,12 @@
             </tr>
         </table>
         <h2>TC03</h2>
-        <h3>Ambiente</h3>
-        <p>Não possui ambiente</p>
+        <h3>Ambiente</h3>        
+        <ul>
+            <li>Um ambiente não é necessário nesse caso</li>
+        </ul>
         <h3>Procedimento</h3>
         <ol>
-            <li>Um ambiente não é necessário nesse caso</li>
             <li>Pegar informação de aluno</li>
             <li>Insere informação</li>
             <li>Selecionar opção "confirmar cadastro"</li>
