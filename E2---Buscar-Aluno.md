@@ -54,7 +54,7 @@
             </tr>
             <tr>
                 <td>TC01</td>
-                <td>Leonardo</td>
+                <td>Juliana</td>
                 <td>112</td>
         </table>
         <h3>Resultados</h3>
@@ -72,7 +72,7 @@
         <h3>Ambiente</h3>
         <ul>
             <li>Aluno já estar cadastrado</li>
-            <li>Nome do aluno ser "Leonardo"</li>
+            <li>Nome do aluno ser "Juliana"</li>
         </ul>
         <h3>Procedimento</h3>
         <ol>
@@ -87,7 +87,7 @@
             </tr>
             <tr>
                 <td>TC01</td>
-                <td>Leo</td>
+                <td>Jubs</td>
                 <td>112</td>
             </tr>
         </table>
