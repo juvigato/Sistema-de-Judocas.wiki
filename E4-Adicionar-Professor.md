@@ -233,7 +233,6 @@
         <table>
             <tr>
                 <th></th>
-                <th>Nome do aluno</th>
                 <th>Mensagem do sistema</th>
             </tr>
             <tr>
