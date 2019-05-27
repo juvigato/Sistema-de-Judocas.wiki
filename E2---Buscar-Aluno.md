@@ -39,7 +39,7 @@
         <h3>Ambiente</h3>
         <ul>
             <li>Aluno já estar cadastrado</li>
-            <li>Nome do aluno ser "Leonardo"</li>
+            <li>Nome do aluno ser "Juliana"</li>
         </ul>
         <h3>Procedimento</h3>
         <ol>
