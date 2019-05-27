@@ -156,7 +156,7 @@
                 <td>Retorna lista de possíveis professores</td>
             </tr>
         </table>
-        <h2>TC03</h2>
+        <h2>03</h2>
         <h3>Ambiente</h3>
         <ul>
             <li>Professor estar cadastrado no sistema</li>
@@ -210,7 +210,7 @@
                 <td>Informa que dados inválidos foram fornecidos</td>
             </tr>
         </table>
-        <h2>TC04</h2>
+        <h2>04</h2>
         <h3>Ambiente</h3>
         <ul>
             <li>Professor estar cadastrado no sistema</li>
