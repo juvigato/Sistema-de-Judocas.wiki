@@ -35,7 +35,7 @@
             </tr>
         </table>
         <h1>Especificação</h1>
-        <h2>TC01</h2>
+        <h2>01</h2>
         <h3>Ambiente</h3>
         <ul>
             <li>Professor estar cadastrado no sistema</li>
@@ -70,7 +70,7 @@
                 <td>Retorna lista de possíveis professores buscados</td>
             </tr>
         </table>
-        <h2>TC02</h2>
+        <h2>02</h2>
         <h3>Ambiente</h3>
         <ul>
             <li>Professor estar cadastrado no sistema?</li>
