@@ -49,7 +49,7 @@
             </tr>
         </table>
         <h1>Especificação</h1>
-        <h2>TC01</h2>
+        <h2>01</h2>
         <h3>Ambiente</h3>
         <ul>
             <li>Entidade estar cadastrada no sistema</li>
@@ -94,7 +94,7 @@
                 <td>Confirma atualização de dados</td>
             </tr>
         </table>
-        <h2>TC02</h2>
+        <h2>02</h2>
         <h3>Ambiente</h3>
         <ul>
             <li>Entidade estar cadastrada no sistema</li>
@@ -142,7 +142,7 @@
                 <td>Retorna lista de possíveis entidades</td>
             </tr>
         </table>
-        <h2>TC03</h2>
+        <h2>03</h2>
         <h3>Ambiente</h3>
         <ul>
             <li>Entidade estar cadastrada no sistema</li>
@@ -202,7 +202,7 @@
                 <td>Informa que dados inválidos foram fornecidos</td>
             </tr>
         </table>
-        <h2>TC04</h2>
+        <h2>04</h2>
         <h3>Ambiente</h3>
         <ul>
             <li>Entidade estar cadastrada no sistema</li>
@@ -239,7 +239,7 @@
             <tr>
                 <td>TC02</td>
                 <td>Junee</td>
-                <td>50.356.456/0001</td>
+                <td> </td>
                 <td>4427-6345</td>
                 <td>4434-5346</td>
                 <td>Rua Giancinto Tognato, 910, Centro, São Judas</td>
