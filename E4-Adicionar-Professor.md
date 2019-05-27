@@ -49,7 +49,7 @@
             </tr>
         </table>
         <h1>Especificação</h1>
-        <h2>TC01</h2>
+        <h2>01</h2>
         <h3>Ambiente</h3>
         <ul>
             <li>Professor não possui cadastro</li>
@@ -97,7 +97,7 @@
                 <td>Confirma cadastro do professor</td>
             </tr>
         </table>
-        <h2>TC02</h2>
+        <h2>02</h2>
         <h3>Ambiente</h3>
         <ul>
             <li>Professor possui cadastro como aluno</li>
@@ -119,7 +119,7 @@
             </tr>
             <tr>
                 <td>TC01</td>
-                <td>Jimin</td>
+                <td>Jimina</td>
                 <td>1254</td>
             </tr>
         </table>
@@ -134,7 +134,7 @@
                 <td>Informa que não encontrou nenhum resultado para aquela pesquisa</td>
             </tr>
         </table>
-        <h2>TC03</h2>
+        <h2>03</h2>
         <h3>Ambiente</h3>
         <ul>
             <li>Professor não ser cadastrado</li>
@@ -156,12 +156,25 @@
                 <th></th>
                 <th>Nome</th>
                 <th>CBJ</th>
+                <th>CPF</th>
+                <th>E-mail</th>
+                <th>Data-nascimento</th>
+                <th>RG</th>
+                <th>Orgão</th>
+                <th>Fone 1</th>
+                <th>Fone 2</th>
             </tr>
             <tr>
                 <td>TC01</td>
                 <td>Jimin</td>
-                <td>1252</td>
-            </tr>
+                <td>Jay</td>
+                <td>501.866.567-67</td>
+                <td>jimin@h.com</td>
+                <td>19/07/95</td>
+                <td>44.127.867-6</td>
+                <td>SSP</td>
+                <td>(11)4342-5678</td>
+                <td>96942-5632</td>
         </table>
         <h3>Resultados</h3>
         <table>
@@ -174,7 +187,7 @@
                 <td>Informa que dados inválidos foram fornecidos</td>
             </tr>
         </table>
-        <h2>TC04</h2>
+        <h2>04</h2>
         <h3>Ambiente</h3>
         <ul>
             <li>Professor não ser cadastrado</li>
@@ -196,12 +209,25 @@
                 <th></th>
                 <th>Nome</th>
                 <th>CBJ</th>
+                <th>CPF</th>
+                <th>E-mail</th>
+                <th>Data-nascimento</th>
+                <th>RG</th>
+                <th>Orgão</th>
+                <th>Fone 1</th>
+                <th>Fone 2</th>
             </tr>
             <tr>
                 <td>TC01</td>
-                <td>Leon</td>
-                <td></td>
-            </tr>
+                <td>Jimin</td>
+                <td>1254</td>
+                <td>  </td>
+                <td>jimin@h.com</td>
+                <td>19/07/95</td>
+                <td>44.127.867-6</td>
+                <td>SSP</td>
+                <td>(11)4342-5678</td>
+                <td>96942-5632</td>
         </table>
         <h3>Resultados</h3>
         <table>
