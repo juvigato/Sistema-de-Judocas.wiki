@@ -189,6 +189,18 @@
             <tr>
                 <td>TC01</td>
                 <td>Jimin</td>
+                <td>1255</td>
+                <td>854.645.667-84</td>
+                <td>jimin@gmail.com</td>
+                <td>08/04/1999</td>
+                <td>50.254.368-6</td>
+                <td>SSP</td>
+                <td>4428-6654</td>
+                <td>98676-5465</td>
+            </tr>
+            <tr>
+                <td>TC02</td>
+                <td>Jimin</td>
                 <td>Jay</td>
                 <td>854.645.667-84</td>
                 <td>jimin@gmail.com</td>
@@ -207,6 +219,8 @@
             </tr>
             <tr>
                 <td>TC01</td>
+                <td>Confirma atualização de dados</td>
+                <td>TC02</td>
                 <td>Informa que dados inválidos foram fornecidos</td>
             </tr>
         </table>
@@ -243,7 +257,19 @@
             <tr>
                 <td>TC01</td>
                 <td>Jimin</td>
-                <td></td>
+                <td>1255</td>
+                <td>854.645.667-84</td>
+                <td>jimin@gmail.com</td>
+                <td>08/04/1999</td>
+                <td>50.254.368-6</td>
+                <td>SSP</td>
+                <td>4428-6654</td>
+                <td>98676-5465</td>
+            </tr>
+<tr>
+                <td>TC02</td>
+                <td>Jimin</td>
+                <td> </td>
                 <td>854.645.667-84</td>
                 <td>jimin@gmail.com</td>
                 <td>08/04/1999</td>
@@ -261,6 +287,8 @@
             </tr>
             <tr>
                 <td>TC01</td>
+                <td>Confirma atualização de dados</td>
+                <td>TC02</td>
                 <td>Informa que dados obrigatórios não foram fornecidos</td>
             </tr>
         </table>
