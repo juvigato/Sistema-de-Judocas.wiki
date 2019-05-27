@@ -220,6 +220,8 @@
             <tr>
                 <td>TC01</td>
                 <td>Confirma atualização de dados</td>
+           </tr>
+            <tr>
                 <td>TC02</td>
                 <td>Informa que dados inválidos foram fornecidos</td>
             </tr>
@@ -288,6 +290,8 @@
             <tr>
                 <td>TC01</td>
                 <td>Confirma atualização de dados</td>
+           </tr>
+            <tr>
                 <td>TC02</td>
                 <td>Informa que dados obrigatórios não foram fornecidos</td>
             </tr>
