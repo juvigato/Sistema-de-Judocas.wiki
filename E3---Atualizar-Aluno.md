@@ -58,7 +58,7 @@
         <h3>Procedimento</h3>
         <ol>
             <li>Selecionar opção "atualizar aluno"</li>
-            <li>Fornecer número CBJ do aluno</li>
+            <li>Fornecer nome do aluno</li>
             <li>Fornecer novos dados</li>
             <li>Selecionar a opção "atualizar dados"</li>
         </ol>
